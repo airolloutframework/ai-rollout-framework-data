@@ -120,7 +120,10 @@ figures.
 Yes. The $299 Framework + Executive Suite, the $200 Executive Suite
 upgrade, the $99 framework-only option and AI at Work seats all carry
 the same 30-day money-back guarantee: email info@airolloutframework.com
-within 30 days for a full refund.
+within 30 days for a full refund. Company-version orders differ: the
+setup fee is fully refundable until you approve the script and
+non-refundable after, and seats are refundable in full within 30 days of
+delivery.
 
 **How is AI at Work different from the Framework?**
 The AI Capability Rollout Framework is a structured 90-day system for
@@ -134,6 +137,12 @@ a certificate. Leaders set the policy; staff learn to work within it.
 Five things: what's safe to share, how to ask, using AI on real work,
 checking the answer, and what to do when something slips. AI at Work
 covers all five in seven short modules (49 minutes in total).
+
+**Can AI at Work be built around our own AI policy?**
+Yes. The company version adds your logo, a welcome video on your policy
+and approved tools, and prompt packs for three departments. It starts at
+$995 setup, plus seats. See
+https://airolloutframework.com/company-branded-ai-training
 
 **How does AI at Work seat pricing work?**
 The tier rate applies to the whole order: $39 for 1 to 14 seats, $29

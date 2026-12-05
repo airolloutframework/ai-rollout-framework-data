@@ -5,6 +5,13 @@ commit history, not a list of every commit, but the milestones that
 changed what the site says, how it's structured, or how discoverable
 it is.
 
+## 2026-12-05 (company version of AI at Work)
+
+- New page `/company-branded-ai-training`: AI at Work built around one company's rules (logo, a welcome video on its AI acceptable use policy and approved tools, its policy file, prompt packs for three departments). Starts at $995 setup, plus seats. It replaces "full customization is quoted after a short conversation" everywhere. Inquiries use a new Netlify form, `company-training-inquiry`.
+- Company-version orders have their own refund terms, stated beside the guarantee: the setup fee is fully refundable until the client approves the script and non-refundable after; seats are refundable in full within 30 days of delivery.
+- Enrolled employees of a company-version client see its materials on `/ai-at-work/`, served by `/api/ai-at-work-company`. Nothing records whether they were opened.
+- The MCP server is version 1.1.6: `get_seat_quote` lists the company version among its alternatives. Tool names and schemas are unchanged.
+
 ## 2026-11-14 (Phase 2: previews, next steps, use cases)
 
 - `/executive` shows samples instead of repeated contents lists: one Board Briefing Pack slide, a redacted first page of the AI Acceptable Use Policy template, the ROI & Impact Calculator's projection with its pre-filled example values, and the AI Adoption Scorecard with sample figures. The nine Rollout & Operations Kit templates are a compact list instead of nine cards. A "first 48 hours" line sits under the headline: the course introduction, the AI Readiness Score as a baseline, and the included 49-minute AI at Work seat.

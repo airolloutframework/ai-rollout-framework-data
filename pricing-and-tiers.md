@@ -139,10 +139,21 @@ completion certificate, and optional captions and transcripts.
 | **Landing page** | [airolloutframework.com/employee-training](https://airolloutframework.com/employee-training) |
 | **Free entry point** | Module 1 video, its transcript and the My AI Goals Worksheet, open with no email gate |
 
-Full customization (your wording, approved tools and your contacts in the
-reporting guide) is quoted after a short conversation. LMS delivery is not
-priced: the page says only "Using an LMS? Ask us about options." No refund
-rule for co-branding is published; do not state one.
+### Company version
+
+[airolloutframework.com/company-branded-ai-training](https://airolloutframework.com/company-branded-ai-training)
+
+| | |
+|---|---|
+| **Setup** | Starts at $995, plus seats at the prices above, at every team size |
+| **Covers** | Logo and company information, one AI policy, one welcome video of about three minutes, three department prompt packs, one revision. Anything more is quoted |
+| **Co-branding** | Included. The free co-branding at 50 or more seats does not reduce the setup fee |
+| **Turnaround** | Script within two business days of completed intake; no fixed time for the finished package |
+| **Refunds** | Setup fee fully refundable until the client approves the script, non-refundable after. Seats refundable in full within 30 days of delivery |
+| **Changes after delivery** | Ask us for a quote |
+
+The seven modules are the same for every company. Rewording inside modules
+is an "ask us" question. LMS delivery is not priced: "Ask us about options."
 
 The buyer manages seats on a seat page (enrollment link, allowed email
 domains, employee progress). Buying seats does not use one: a buyer who

@@ -31,7 +31,7 @@
   },
   {
     "question": "Is there a money-back guarantee?",
-    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund.",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Company-version orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
     "source_url": "https://airolloutframework.com/"
   },
   {
@@ -186,12 +186,12 @@
   },
   {
     "question": "Can we add our logo?",
-    "answer": "Yes. Co-branding is $249 once, free at 50+ seats.",
+    "answer": "Yes. Co-branding is $249 once, free at 50+ seats. For a welcome video and prompt packs of your own, see company-branded AI training.",
     "source_url": "https://airolloutframework.com/employee-training"
   },
   {
     "question": "Is there a guarantee?",
-    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund.",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Company-version orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
     "source_url": "https://airolloutframework.com/employee-training"
   },
   {
@@ -211,7 +211,7 @@
   },
   {
     "question": "Is this AI acceptable use training we can send to every employee?",
-    "answer": "Yes. AI at Work is a 49-minute AI acceptable use training course: what data is safe to share, which tools are approved, how to prompt, and how to check AI's work. HR sends one enrollment link, each employee finishes seven modules, passes a 12-question quiz and downloads a completion certificate with a unique certificate ID.",
+    "answer": "Yes. AI at Work is a 49-minute AI acceptable use training course: what data is safe to share, which tools are approved, how to prompt, and how to check AI's work. HR sends one enrollment link, each employee finishes seven modules, passes a 12-question quiz and downloads a completion certificate with a unique certificate ID. If you want it built around your own AI acceptable use policy, see company-branded AI training.",
     "source_url": "https://airolloutframework.com/employee-training"
   },
   {
@@ -396,7 +396,7 @@
   },
   {
     "question": "Can I get a refund?",
-    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund.",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Company-version orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
     "source_url": "https://airolloutframework.com/contact"
   },
   {
@@ -406,7 +406,7 @@
   },
   {
     "question": "Do you offer group or organizational pricing?",
-    "answer": "Yes. For teams, AI at Work is priced per seat: $39 for 1 to 14 seats, $29 for 15 to 49 and $19 for 50 or more, and the rate applies to the whole order. Leaders who run the rollout usually choose the Executive Suite ($299 one-time, including one AI at Work seat). Email info@airolloutframework.com above 500 seats or for customization.",
+    "answer": "Yes. For teams, AI at Work is priced per seat: $39 for 1 to 14 seats, $29 for 15 to 49 and $19 for 50 or more, and the rate applies to the whole order. Leaders who run the rollout usually choose the Executive Suite ($299 one-time, including one AI at Work seat). Email info@airolloutframework.com above 500 seats. For your own welcome video and prompt packs, see company-branded AI training.",
     "source_url": "https://airolloutframework.com/contact"
   },
   {
@@ -453,6 +453,136 @@
     "question": "What are examples of AI adoption framework phases?",
     "answer": "In the AI Capability Rollout Framework, the phases are: Establish Clarity & Guardrails (readiness baseline, governance, named owner), Controlled Pilot (one measured workflow with leadership approval), and Measure, Formalize & Scale (before/after results, executive briefing, scaling roadmap). Each phase ends in a written go/no-go decision rather than an open-ended rollout.",
     "source_url": "https://airolloutframework.com/ai-adoption-framework"
+  },
+  {
+    "question": "What is company-branded AI acceptable use training?",
+    "answer": "It is AI at Work, our AI training for employees, set up around your company's rules. Your employees see your logo, a welcome video on your AI policy and approved tools, your policy file and prompt packs for three departments, followed by the seven course modules, a quiz and a certificate.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "How much does it cost?",
+    "answer": "It starts at $995 setup, plus seats. Seats are $39 each for 1 to 14, $29 for 15 to 49 and $19 for 50 or more, and the rate applies to the whole order. We confirm your quote after a short call.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "What does the $995 setup include?",
+    "answer": "Your logo and company information, one AI policy, one welcome video of about three minutes, three department prompt packs and one revision. Anything more is quoted.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "How is it different from $249 co-branding?",
+    "answer": "Co-branding adds your logo, your company information and a written intro in your words, and it is free at 50 or more seats. The company version includes co-branding and adds the welcome video, your policy file and three department prompt packs. The free co-branding at 50 or more seats does not reduce the setup fee.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "Do the seven modules change?",
+    "answer": "No. Every company gets the same seven modules. Your welcome video, policy file and prompt packs sit above them on each employee's course page. Course progress covers the seven modules and the quiz; viewing of the welcome video is not tracked. If you want wording inside a module changed, ask us.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "What is shadow AI, and how does this training help?",
+    "answer": "Shadow AI is the use of AI tools for work without the company's approval. The training names your approved tools, shows what information never goes into them and tells people who to ask, so there is a clear and safe alternative.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "Who writes the AI acceptable use policy?",
+    "answer": "You do. You supply and approve your company's AI acceptable use policy. The Executive Suite includes editable policy templates if you want a starting point. Neither the templates nor this training is legal advice.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "What if we don't have an AI policy yet?",
+    "answer": "Send the inquiry anyway and tell us. We need an approved policy before we write the script. You can write your own or start from the editable templates in the Executive Suite, then have the right people in your company approve it.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "What do you need from us?",
+    "answer": "Your logo, your company information, your approved AI policy, your list of approved tools, who employees should ask, and the three departments for the prompt packs. We collect these privately after you say yes. You approve the script and assign seats.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "How long does it take?",
+    "answer": "You get the script within two business days of completed intake. We don't promise a fixed time for the finished package, which depends on your approval of the script and your seat order.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "Can we get a refund?",
+    "answer": "The setup fee is fully refundable until you approve the script and non-refundable after. Seats are refundable in full within 30 days of delivery.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "What happens when our AI policy changes?",
+    "answer": "Ask us for a quote. Changes to your video, policy file or prompt packs after delivery are quoted.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "Can we use our leader's photo?",
+    "answer": "Yes. Add your leader's photo if you like. Send it with your intake, with their permission to use it.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "Is this AI security awareness training?",
+    "answer": "In part. It covers what information is safe to share, approved tools, shadow AI, checking AI output and reporting a slip. It is not a general cybersecurity course: it has no phishing, password or network security modules.",
+    "source_url": "https://airolloutframework.com/company-branded-ai-training"
+  },
+  {
+    "question": "Is AI going to take my job?",
+    "answer": "Nobody can honestly promise yes or no. The evidence so far shows no widespread, economy-wide job displacement, but employment among workers aged 22 to 25 in the most AI-exposed jobs is about 19 percent below where it would have been. Tasks are changing first, and entry-level hiring is feeling it most.",
+    "source_url": "https://airolloutframework.com/podcast/is-ai-going-to-take-my-job/"
+  },
+  {
+    "question": "What should I tell employees who ask if AI will replace them?",
+    "answer": "Give a three-sentence answer: what we know (we are using AI for these specific tasks, and why), what we don't know (we don't know how every role will change), and what we will do (time to learn, training built around the actual work, and early notice of changes).",
+    "source_url": "https://airolloutframework.com/podcast/is-ai-going-to-take-my-job/"
+  },
+  {
+    "question": "Should I promise nobody will lose a job to AI?",
+    "answer": "Not unless leadership has decided that and put it in writing. A promise you can't keep is worse than no promise.",
+    "source_url": "https://airolloutframework.com/podcast/is-ai-going-to-take-my-job/"
+  },
+  {
+    "question": "Which jobs are most affected by AI so far?",
+    "answer": "In Stanford's analysis, the pressure shows up first among young workers aged 22 to 25 in highly AI-exposed jobs such as customer service and software development, mostly through reduced hiring rather than firing. Researchers call these early indicators, not proof of cause.",
+    "source_url": "https://airolloutframework.com/podcast/is-ai-going-to-take-my-job/"
+  },
+  {
+    "question": "What is the difference between augmentation and automation?",
+    "answer": "Automation means the AI does the task instead of the person. Augmentation means the AI helps the person do the task, and the person still makes the call. Stanford found employment flat or rising where AI is used to help the person.",
+    "source_url": "https://airolloutframework.com/podcast/is-ai-going-to-take-my-job/"
+  },
+  {
+    "question": "How can managers reduce employees' fear about AI?",
+    "answer": "Gallup found that employees who feel their organization cares about their wellbeing, and who feel respected, are less afraid of being displaced. Map the tasks in each role, protect learning time, and give people the honest three-sentence answer.",
+    "source_url": "https://airolloutframework.com/podcast/is-ai-going-to-take-my-job/"
+  },
+  {
+    "question": "Why did AI save time but not reduce headcount or vendor spend?",
+    "answer": "Saved minutes are spread across many people in small pieces, so they do not add up to a position or a contract. Headcount and vendor spend change only when someone makes a deliberate decision, such as not backfilling a role, bringing work in-house, or reducing a contract's scope at renewal.",
+    "source_url": "https://airolloutframework.com/podcast/where-did-the-saved-time-go/"
+  },
+  {
+    "question": "Is the 40 hours a month figure real?",
+    "answer": "Almost every time-saved figure is self-reported. The ECB found a median of 3 hours saved per week among workers surveyed, but only 48.8% of workers both use AI and report saving time, so the economy-wide gain is about 3.8%. Treat self-reported savings as early indicators, not proof.",
+    "source_url": "https://airolloutframework.com/podcast/where-did-the-saved-time-go/"
+  },
+  {
+    "question": "Where does AI-saved time actually go?",
+    "answer": "Three places: back into supervising and fixing the AI's output (6.4 hours a week in the Work AI Institute survey), into cleaning up low-quality AI output known as workslop (about 2 hours per incident in the BetterUp study), and into the normal day with no decision attached. Gartner says most organizations lack a mechanism to convert AI efficiencies into financial impact.",
+    "source_url": "https://airolloutframework.com/podcast/where-did-the-saved-time-go/"
+  },
+  {
+    "question": "What is freed capacity?",
+    "answer": "Freed capacity is the working time AI gives back that nobody has spent yet. Gartner's finance analysts call AI-generated capacity \"a resource, not a return.\" It becomes a return only after someone chooses what to do with it.",
+    "source_url": "https://airolloutframework.com/podcast/where-did-the-saved-time-go/"
+  },
+  {
+    "question": "What are the steps to turn saved time into business value?",
+    "answer": "Gartner suggests three: decide where freed capacity should go, build that into team goals so people are accountable for how it gets used, and measure what happens after the time is saved in revenue, avoided cost or faster decisions, not in hours.",
+    "source_url": "https://airolloutframework.com/podcast/where-did-the-saved-time-go/"
+  },
+  {
+    "question": "Does AI adoption always reduce headcount?",
+    "answer": "No. In Gartner's survey of 1,303 senior leaders, 23% said AI reduced headcount in their function and 17% said it increased it. Gartner also says some functions are adding roles because adoption raises demand for digital skills. These are early indicators, not forecasts.",
+    "source_url": "https://airolloutframework.com/podcast/where-did-the-saved-time-go/"
   },
   {
     "question": "What is the 5-Minute AI Audit?",
