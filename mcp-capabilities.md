@@ -25,7 +25,7 @@ Content-Type: application/json
 - **CORS:** `Access-Control-Allow-Origin: *`; allowed request headers
   `Content-Type`, `Mcp-Session-Id`, `MCP-Protocol-Version`
 - **Protocol versions supported:** `2025-06-18`, `2025-03-26`, `2024-11-05`
-- **Server info:** `{ "name": "ai-rollout-framework", "version": "1.1.6" }`
+- **Server info:** `{ "name": "ai-rollout-framework", "version": "1.2.0" }`
 - **Instructions:** `initialize` returns an `instructions` string that tells
   a client the content is public, which tools are read-only, and that
   `email_me_the_kit` is the only tool that writes and needs the user's
@@ -46,7 +46,7 @@ Content-Type: application/json
 {"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","clientInfo":{"name":"example-client","version":"1.0"}}}
 
 // Response
-{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"ai-rollout-framework","version":"1.1.5"},"instructions":"Public information about the AI Capability Rollout Framework, a 90-day AI adoption system for managers and directors at small and mid-sized organizations. No authentication. Every tool returns only published, public content: no scoring internals, answer keys or members-only material. Eight tools are read-only lookups or calculations. assess_ai_readiness scores answers the user gives you and returns a readiness stage and a next step; ask the user each question and never guess answers. get_seat_quote calculates a price and takes no order. email_me_the_kit is the only tool that writes: it adds an address to a mailing list and emails the free Briefing Kit, so call it only after the user has asked for the kit by email, given their address and agreed to be emailed. No tool takes payment; purchases happen on airolloutframework.com. No tool books or requests a consultation: the Rollout Strategy Session appears in get_pricing for information only, because it is sold to signed-in Executive Suite members in the members area."}}
+{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"ai-rollout-framework","version":"1.2.0"},"instructions":"Public information about the AI Capability Rollout Framework, a 90-day AI adoption system for managers and directors at small and mid-sized organizations. No authentication. Every tool returns only published, public content: no scoring internals, answer keys or members-only material. Eight tools are read-only lookups or calculations. assess_ai_readiness scores answers the user gives you and returns a readiness stage and a next step; ask the user each question and never guess answers. get_seat_quote calculates a price and takes no order. email_me_the_kit is the only tool that writes: it adds an address to a mailing list and emails the free Briefing Kit, so call it only after the user has asked for the kit by email, given their address and agreed to be emailed. No tool takes payment; purchases happen on airolloutframework.com. No tool books or requests a call: the only human option is a free 30-minute call booked on the Custom AI at Work page."}}
 ```
 
 Follow with `notifications/initialized` (a notification: send it with no
@@ -97,25 +97,26 @@ member data.
 
 ### 2. `get_pricing`
 
-Returns current one-time prices and checkout URLs for every product, in
-the order the site presents them: the Framework + Executive Suite bundle
-(the recommended offer, with its upgrade price for existing framework
-owners), the framework on its own, and AI at Work (per-seat tiers,
-co-branding, the company version and the Rollout Pack). `recommendedOffer` names the
-recommended product's key. `executiveSuite.strategySession` lists the
-$150 Rollout Strategy Session (60 minutes, Executive Suite members only)
-for information: it carries no booking link and no tool books or
-requests one, which keeps the 2026-10-08 decision not to add a
-consultation-request tool. Members buy and book it in the members area.
+Returns current one-time prices and checkout URLs. Since Release 2
+(2026-12-15) there are three prices: the Executive Suite ($249.99, the
+one core product, which includes the full framework course and one AI
+at Work seat), the AI at Work seat ($9.99) and the 10-pack ($89.91, pay
+for 9, get 10). `aiAtWork.pricing` also carries branding ($299 once, any
+company size) and `custom`, the Custom AI at Work quote formula ($995
+setup, $299 branding if wanted, $2,495 for the first custom module and
+$1,995 for each one after it, plus seats). The only human option is a
+free 30-minute call booked on the Custom AI at Work page; no tool books
+or requests one, which keeps the 2026-10-08 decision not to add a
+consultation-request tool.
 
 Everything comes from `api/framework.json`; nothing is retyped. With the
-`ref=mcp` parameters removed, `executiveSuite`, `framework.price` and
-`aiAtWork.pricing` are identical to that file (checked by
+`ref=mcp` parameters removed, `executiveSuite` and `aiAtWork.pricing`
+are identical to that file (checked by
 `tools/test-mcp.mjs`).
 
 **Input:** none (`{}`)
 
-**Returns:** `recommendedOffer`, `executiveSuite`, `framework`, `aiAtWork`,
+**Returns:** `recommendedOffer`, `executiveSuite`, `aiAtWork`,
 `lastUpdated`.
 
 ### 3. `get_faq`
@@ -131,11 +132,11 @@ item. Source: `api/faq.json`, mirroring
 
 ### 4. `get_ai_at_work_course`
 
-Returns the public outline of AI at Work: Essentials for Every Employee,
-the employee AI training course: the seven modules with titles, runtimes,
-descriptions and download names, what's included (quiz, certificate,
-tools, captions), the free preview, seat pricing tiers, co-branding, the
-seat every Executive Suite includes, the Rollout Pack and the guarantee.
+Returns the public outline of AI at Work, the employee AI training
+course: the seven modules with titles, runtimes, descriptions and
+download names, what's included (quiz, certificate, tools, captions),
+the free preview, seat pricing ($9.99 a seat, $89.91 a 10-pack),
+branding, the seat every Executive Suite includes and the guarantee.
 Public information only (no transcripts or quiz content). Sourced from
 `api/framework.json` (`aiAtWork`).
 
@@ -222,33 +223,38 @@ delivers it by email.
 ### 8. `get_seat_quote`
 
 Calculates the AI at Work cost for a number of seats, with optional
-co-branding. Every rate, threshold and fee is read from
-`api/framework.json`: the per-seat rate for the seat count (the tier rate
-applies to the whole order), the co-branding fee (waived at the free
-threshold), a `cheaperAlternative` when a higher tier's minimum seat count
-costs less in total, the Executive Suite and Rollout Pack as
-alternatives, the guarantee text, and a buy link. It does not take an
-order; the seat count is entered on the enrollment page.
+branding. Every price is read from `api/framework.json`. The order is
+filled with as many 10-packs as fit, then single seats; when the
+leftover singles would cost at least as much as a 10-pack, they become
+one more 10-pack and `bonusSeatNote` says how many extra seats the buyer
+gets. The result also names Custom AI at Work (with its quote formula)
+and the Executive Suite as alternatives, the guarantee text, and a buy
+link. It does not take an order; the seat count is entered on the
+enrollment page.
 
-**Input:** `{ "seats": <integer 1–500, required>, "coBranding": <boolean, optional, default false> }`
+**Input:** `{ "seats": <integer 1–500, required>, "branding": <boolean, optional, default false> }`
+(`coBranding`, the pre-1.2.0 name, is still accepted.)
 
 **Edge cases** (captured): more than 500 seats returns a plain message
 with the contact address in `aiAtWork.contact`; `0`, `2.5`, a string or a
 missing `seats` returns a tool-level error (`isError: true`) saying what
 is required.
 
-**Example result for 14 seats** (abridged):
+**Example result for 9 seats with branding** (abridged):
 ```json
 {
-  "seats": 14,
-  "tier": "1 to 14 seats",
-  "perSeat": 39,
-  "seatSubtotal": 546,
-  "coBranding": {"requested": false, "fee": 0, "note": null},
-  "total": 546,
+  "seatsRequested": 9,
+  "seatsReceived": 10,
+  "tenPacks": 1,
+  "singleSeats": 0,
+  "seatPrice": 9.99,
+  "tenPackPrice": 89.91,
+  "seatSubtotal": 89.91,
+  "branding": {"requested": true, "fee": 299, "note": "Branding is $299 once, for any company size."},
+  "total": 388.91,
   "currency": "USD",
-  "cheaperAlternative": {"seats": 15, "total": 435, "saves": 111, "note": "..."},
-  "alternatives": {"executiveSuite": {"...": "..."}, "rolloutPack": {"...": "..."}},
+  "bonusSeatNote": "9 seats cost the same as 10, so the order includes 1 extra seat.",
+  "alternatives": {"custom": {"...": "..."}, "executiveSuite": {"...": "..."}},
   "guarantee": "30-day money-back guarantee",
   "buyUrl": "https://airolloutframework.com/enroll?product=ai-at-work&ref=mcp",
   "fullAssessment": {"...": "..."}

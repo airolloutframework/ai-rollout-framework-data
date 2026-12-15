@@ -36,7 +36,7 @@
   },
   {
     "question": "Is this a one-time purchase?",
-    "answer": "Yes. Both options are one-time payments with lifetime access to all current content and future updates: $299 for the Executive Suite, which includes the framework, or $99 for the framework only. No subscription, no renewal.",
+    "answer": "Yes. The Executive Suite is a one-time payment of $249.99 with lifetime access to all current content and future updates. No subscription, no renewal.",
     "source_url": "https://airolloutframework.com/"
   },
   {
@@ -115,8 +115,8 @@
     "source_url": "https://airolloutframework.com/executive"
   },
   {
-    "question": "What is included in the AI Executive Suite?",
-    "answer": "Everything in the AI Capability Rollout Framework, plus the Board Briefing Pack (an 18-slide editable PowerPoint investment case), the AI ROI & Impact Calculator (a web tool), the AI Governance & Policy Kit (three editable Word templates: an acceptable use policy, data safety guidelines and a vendor assessment checklist), 90-day execution roadmaps for Sales, Operations, HR, Marketing and IT, the Rollout & Operations Kit (nine editable templates for running the rollout: data classification, enterprise AI tiers, shadow AI discovery, policy rollout, incident response, Microsoft Copilot readiness, vendor AI risk, AI champions and adoption tracking), the Executive Audio Masterclass (59 minutes of audio in 11 chaptered segments), the AI Glossary for Leaders (a 20-page PDF), the Leading Our AI Rollout deck (15 editable slides with speaker notes), and one seat of AI at Work, the 49-minute employee course.",
+    "question": "What is included in the Executive Suite?",
+    "answer": "The full AI Capability Rollout Framework course, plus the Board Briefing Pack (an 18-slide editable PowerPoint investment case), the AI ROI & Impact Calculator (a web tool), the AI Governance & Policy Kit (three editable Word templates: an acceptable use policy, data safety guidelines and a vendor assessment checklist), 90-day execution roadmaps for Sales, Operations, HR, Marketing and IT, the Rollout & Operations Kit (nine editable templates for running the rollout: data classification, enterprise AI tiers, shadow AI discovery, policy rollout, incident response, Microsoft Copilot readiness, vendor AI risk, AI champions and adoption tracking), the Executive Audio Masterclass (59 minutes of audio in 11 chaptered segments), the AI Glossary for Leaders (a 20-page PDF), the Leading Our AI Rollout deck (15 editable slides with speaker notes), and one seat of AI at Work, the 49-minute employee course.",
     "source_url": "https://airolloutframework.com/executive"
   },
   {
@@ -125,13 +125,8 @@
     "source_url": "https://airolloutframework.com/executive"
   },
   {
-    "question": "How is the Executive Suite different from the $99 framework?",
-    "answer": "The $99 framework is the complete 90-day system for leading an AI rollout: governance, a controlled pilot, measurement, and a briefing on the pilot's results. The Executive Suite is for the leader who also has to take the whole programme to a board or leadership team. It adds the investment case, the ROI model, a full set of AI policy templates and department-by-department plans. The Executive Suite is only sold together with the framework.",
-    "source_url": "https://airolloutframework.com/executive"
-  },
-  {
     "question": "I already own the framework. Can I upgrade?",
-    "answer": "Yes. Framework owners can add the Executive Suite for $200 instead of $299. Sign in to the members area with the email you bought the framework with, then choose the upgrade. It appears in your members area as soon as payment completes.",
+    "answer": "Yes. If you bought the framework on its own before it became part of the Executive Suite, sign in to the members area with the email you bought it with and choose the upgrade there. It appears in your members area as soon as payment completes.",
     "source_url": "https://airolloutframework.com/executive"
   },
   {
@@ -146,12 +141,7 @@
   },
   {
     "question": "Is there a money-back guarantee on the Executive Suite?",
-    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. The same applies to the $200 upgrade.",
-    "source_url": "https://airolloutframework.com/executive"
-  },
-  {
-    "question": "Can Executive Suite members book time with Steve?",
-    "answer": "Yes. Suite members can book a Rollout Strategy Session: a 60-minute one-to-one video call with Steve Buckner to work through their rollout plan, pilots or board case. It costs $150 per session, one-time, and is bought and booked in the members area after signing in; it is not sold separately. Sessions are limited to four a month, one a day. If you can't book a time within 30 days of paying, or you cancel at least 24 hours before the session, you get a full refund.",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. The same applies to the upgrade.",
     "source_url": "https://airolloutframework.com/executive"
   },
   {
@@ -181,17 +171,17 @@
   },
   {
     "question": "How does seat pricing work?",
-    "answer": "The tier rate applies to the whole order: $39 for 1 to 14 seats, $29 for 15 to 49, $19 for 50 or more.",
+    "answer": "$9.99 per seat, or $89.91 for a 10-pack (pay for 9, get 10). Orders fill with 10-packs first, then single seats.",
     "source_url": "https://airolloutframework.com/employee-training"
   },
   {
     "question": "Can we add our logo?",
-    "answer": "Yes. Co-branding is $249 once, free at 50+ seats. For a welcome video and prompt packs of your own, see company-branded AI training.",
+    "answer": "Yes. Branding adds your logo, company information and an intro in your words. It is a one-time option at checkout, the same price for any company size. For a welcome video and prompt packs of your own, see Custom AI at Work.",
     "source_url": "https://airolloutframework.com/employee-training"
   },
   {
     "question": "Is there a guarantee?",
-    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Company-version orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Custom AI at Work orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
     "source_url": "https://airolloutframework.com/employee-training"
   },
   {
@@ -201,7 +191,7 @@
   },
   {
     "question": "Does it work in our LMS?",
-    "answer": "Using an LMS? Ask us about options.",
+    "answer": "It runs in the browser from one enrollment link, so most teams do not need an LMS. To talk through yours, book the free 30-minute call on the Custom AI at Work page.",
     "source_url": "https://airolloutframework.com/employee-training"
   },
   {
@@ -211,7 +201,7 @@
   },
   {
     "question": "Is this AI acceptable use training we can send to every employee?",
-    "answer": "Yes. AI at Work is a 49-minute AI acceptable use training course: what data is safe to share, which tools are approved, how to prompt, and how to check AI's work. HR sends one enrollment link, each employee finishes seven modules, passes a 12-question quiz and downloads a completion certificate with a unique certificate ID. If you want it built around your own AI acceptable use policy, see company-branded AI training.",
+    "answer": "Yes. AI at Work is a 49-minute AI acceptable use training course: what data is safe to share, which tools are approved, how to prompt, and how to check AI's work. HR sends one enrollment link, each employee finishes seven modules, passes a 12-question quiz and downloads a completion certificate with a unique certificate ID. If you want it built around your own AI acceptable use policy, see Custom AI at Work.",
     "source_url": "https://airolloutframework.com/employee-training"
   },
   {
@@ -406,7 +396,7 @@
   },
   {
     "question": "Do you offer group or organizational pricing?",
-    "answer": "Yes. For teams, AI at Work is priced per seat: $39 for 1 to 14 seats, $29 for 15 to 49 and $19 for 50 or more, and the rate applies to the whole order. Leaders who run the rollout usually choose the Executive Suite ($299 one-time, including one AI at Work seat). Email info@airolloutframework.com above 500 seats. For your own welcome video and prompt packs, see company-branded AI training.",
+    "answer": "Yes. For teams, AI at Work is $9.99 per seat, or $89.91 for a 10-pack (pay for 9, get 10). Leaders who run the rollout usually choose the Executive Suite ($249.99 one-time, including one AI at Work seat). Email info@airolloutframework.com above 500 seats. For your own welcome video and prompt packs, see Custom AI at Work.",
     "source_url": "https://airolloutframework.com/contact"
   },
   {
@@ -455,28 +445,28 @@
     "source_url": "https://airolloutframework.com/ai-adoption-framework"
   },
   {
-    "question": "What is company-branded AI acceptable use training?",
-    "answer": "It is AI at Work, our AI training for employees, set up around your company's rules. Your employees see your logo, a welcome video on your AI policy and approved tools, your policy file and prompt packs for three departments, followed by the seven course modules, a quiz and a certificate.",
+    "question": "What is Custom AI at Work?",
+    "answer": "It is AI at Work, our AI training for employees, set up around your company's rules. Your employees see a welcome video on your AI policy and approved tools, your policy file and prompt packs for three departments, with your branding and custom modules if you choose them, followed by the seven course modules, a quiz and a certificate.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
     "question": "How much does it cost?",
-    "answer": "It starts at $995 setup, plus seats. Seats are $39 each for 1 to 14, $29 for 15 to 49 and $19 for 50 or more, and the rate applies to the whole order. We confirm your quote after a short call.",
+    "answer": "Setup is $995. Branding adds $299 once, at any company size. A custom module is $2,495, and $1,995 for each one after the first. Seats are $9.99 each, or $89.91 per 10-pack. The instant quote on this page adds it up, and we confirm it on a free 30-minute call.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
     "question": "What does the $995 setup include?",
-    "answer": "Your logo and company information, one AI policy, one welcome video of about three minutes, three department prompt packs and one revision. Anything more is quoted.",
+    "answer": "One AI policy, one welcome video of about three minutes, three department prompt packs and one revision. Branding and custom modules are separate lines in the quote. Anything more is quoted.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
-    "question": "How is it different from $249 co-branding?",
-    "answer": "Co-branding adds your logo, your company information and a written intro in your words, and it is free at 50 or more seats. The company version includes co-branding and adds the welcome video, your policy file and three department prompt packs. The free co-branding at 50 or more seats does not reduce the setup fee.",
+    "question": "What does branding add?",
+    "answer": "Branding adds your logo on the course pages and certificates, your company information and a written intro in your words. It is $299 once, the same at any company size. You can also add it at checkout when you buy seats, without the setup.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
     "question": "Do the seven modules change?",
-    "answer": "No. Every company gets the same seven modules. Your welcome video, policy file and prompt packs sit above them on each employee's course page. Course progress covers the seven modules and the quiz; viewing of the welcome video is not tracked. If you want wording inside a module changed, ask us.",
+    "answer": "No. Every company gets the same seven modules. Your welcome video, policy file and prompt packs sit above them on each employee's course page. Course progress covers the seven modules and the quiz; viewing of the welcome video is not tracked. If you want a module of your own, add a custom module to your quote.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
@@ -491,7 +481,7 @@
   },
   {
     "question": "What if we don't have an AI policy yet?",
-    "answer": "Send the inquiry anyway and tell us. We need an approved policy before we write the script. You can write your own or start from the editable templates in the Executive Suite, then have the right people in your company approve it.",
+    "answer": "Book the free call anyway and tell us. We need an approved policy before we write the script. You can write your own or start from the editable templates in the Executive Suite, then have the right people in your company approve it.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
@@ -511,7 +501,7 @@
   },
   {
     "question": "What happens when our AI policy changes?",
-    "answer": "Ask us for a quote. Changes to your video, policy file or prompt packs after delivery are quoted.",
+    "answer": "Changes to your video, policy file or prompt packs after delivery are quoted. Book the free call and tell us what changed.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {

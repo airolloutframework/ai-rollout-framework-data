@@ -5,6 +5,16 @@ commit history, not a list of every commit, but the milestones that
 changed what the site says, how it's structured, or how discoverable
 it is.
 
+## 2026-12-15 (Release 2: one offer, three prices)
+
+- Pricing is three prices: the Executive Suite at $249.99 (the full framework course, the Suite and one AI at Work seat), AI at Work seats at $9.99, and a 10-pack at $89.91 (pay for 9, get 10). The framework-only option, the previous Suite price, the Rollout Pack, the three seat tiers and the paid co-branding add-on are retired. Branding is $299 once at any company size.
+- All custom work has one name, Custom AI at Work. `/company-branded-ai-training` gives an instant quote from three inputs (seats, branding, custom modules) with a free 30-minute call booked beside it; the inquiry form is gone.
+- The paid Rollout Strategy Session is off every public page and the members area. The free 30-minute call is the only one-to-one option.
+- One primary button per public page, one name per thing ("Executive Suite", "AI at Work", "Custom AI at Work"), and "in IT since 1986" with no year counts. The `/framework` video that mentioned the former brand, with its schema, is removed.
+- The contact and readiness-score forms are registered with Netlify Forms again, so their submissions arrive.
+- New for every framework buyer: the AI Capability Playbook (months 4 to 24), the AI Champions & Team Routines Kit (the champions guide merged with weekly and monthly routine cards), and the AI Adoption Scorecard with new Habits and Backlog sheets. Four course lessons carry a short note where the video and the current tools differ.
+- The MCP server is version 1.2.0: `get_pricing` and `get_seat_quote` follow the new prices, and `get_seat_quote` takes `branding` (the old `coBranding` name still works).
+
 ## 2026-12-14 (one connected framework in the members area)
 
 - The members area shows the framework on one page: one 90-day cycle with two leadership gates, and three horizons (Launch, days 1–90; Advance, months 4–12; Sustain, year two onward). The Executive Suite section is arranged by horizon and job instead of by file type, with four entry points by maturity, an "I need to…" jump list, and a "use it when" line and length on every file. The Rollout Strategy Session is described as a quarterly capability review (same price and checkout).

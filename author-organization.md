@@ -11,7 +11,7 @@ of *The AI Rollout Podcast*
 **LinkedIn:** [linkedin.com/in/it-steve](https://www.linkedin.com/in/it-steve)
 **Microsoft Learn:** [learn.microsoft.com/users/azuresteven](https://learn.microsoft.com/en-us/users/azuresteven/)
 
-40+ years in IT since 1986, spanning infrastructure, Microsoft training,
+In IT since 1986, spanning infrastructure, Microsoft training,
 cloud architecture, and enterprise systems. Currently a Cloud Systems
 Engineer in a Microsoft enterprise environment, with hands-on enterprise
 AI governance experience.

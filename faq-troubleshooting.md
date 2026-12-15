@@ -111,17 +111,16 @@ capability-first, not technology-first, rollout.
 ## Product and enrollment
 
 **Is the AI Capability Rollout Framework a one-time purchase?**
-Yes. $99 is a one-time payment with lifetime access to all current
-content and future framework updates. No subscription, no renewal fee.
-See [pricing-and-tiers.md](pricing-and-tiers.md) for current, verified
-figures.
+Yes. The framework is sold as the Executive Suite: $249.99 once, with
+lifetime access to all current content and future updates. No
+subscription, no renewal fee. See [pricing-and-tiers.md](pricing-and-
+tiers.md).
 
 **Is there a money-back guarantee?**
-Yes. The $299 Framework + Executive Suite, the $200 Executive Suite
-upgrade, the $99 framework-only option and AI at Work seats all carry
-the same 30-day money-back guarantee: email info@airolloutframework.com
-within 30 days for a full refund. Company-version orders differ: the
-setup fee is fully refundable until you approve the script and
+Yes. The Executive Suite ($249.99) and AI at Work seats carry the same
+30-day money-back guarantee: email info@airolloutframework.com within 30
+days for a full refund. Custom AI at Work orders differ: the setup fee
+and custom modules are fully refundable until you approve the script and
 non-refundable after, and seats are refundable in full within 30 days of
 delivery.
 
@@ -139,40 +138,33 @@ checking the answer, and what to do when something slips. AI at Work
 covers all five in seven short modules (49 minutes in total).
 
 **Can AI at Work be built around our own AI policy?**
-Yes. The company version adds your logo, a welcome video on your policy
-and approved tools, and prompt packs for three departments. It starts at
-$995 setup, plus seats. See
+Yes. Custom AI at Work adds a welcome video on your policy and approved
+tools, your policy file and prompt packs for three departments, with
+optional branding ($299) and custom modules. Setup is $995, plus seats.
+The page gives an instant quote and a free 30-minute call:
 https://airolloutframework.com/company-branded-ai-training
 
 **How does AI at Work seat pricing work?**
-The tier rate applies to the whole order: $39 for 1 to 14 seats, $29
-for 15 to 49, $19 for 50 or more. So 15 seats ($435) cost less than 14
-($546). Co-branding is $249 once, free at 50+ seats. Every Executive
-Suite includes one seat. For new buyers, the Rollout Pack ($899) is the
-Executive Suite plus 25 additional seats, 26 in all.
+$9.99 per seat, or $89.91 for a 10-pack (pay for 9, get 10). Orders fill
+with 10-packs first, then single seats. Branding is $299 once, the same
+at any company size. Every Executive Suite includes one seat.
 
-**What is the AI Executive Suite and how much does it cost?**
-The AI Executive Suite is everything in the AI Capability Rollout
-Framework, plus the board-level layer: an editable Board Briefing Pack, the AI ROI & Impact
-Calculator, the AI Governance & Policy Kit, 90-day department
-roadmaps, the Rollout & Operations Kit (nine templates for running the
-rollout), a 59-minute Executive Audio Masterclass, the AI Glossary for
-Leaders (a 20-page PDF), the Leading Our AI Rollout deck (15 editable
-slides with speaker notes) and one seat of AI at Work, the 49-minute
-employee course. It is the recommended option, sold as a bundle with the framework for
-$299 one-time, with lifetime access and a 30-day money-back guarantee.
-Existing framework owners can upgrade for $200. The framework is also
-available on its own for $99. See
-[pricing-and-tiers.md](pricing-and-tiers.md).
+**What is the Executive Suite and how much does it cost?**
+The Executive Suite is the one product we sell: the full AI Capability
+Rollout Framework course, plus the board-level layer: an editable Board
+Briefing Pack, the AI ROI & Impact Calculator, the AI Governance &
+Policy Kit, 90-day department roadmaps, the Rollout & Operations Kit
+(nine templates for running the rollout), a 59-minute Executive Audio
+Masterclass, the AI Glossary for Leaders (a 20-page PDF), the Leading
+Our AI Rollout deck (15 editable slides with speaker notes) and one seat
+of AI at Work, the 49-minute employee course. It costs $249.99 one-time,
+with lifetime access and a 30-day money-back guarantee. See [pricing-
+and-tiers.md](pricing-and-tiers.md).
 
 **Can Executive Suite members book time with Steve?**
-Yes. Suite members can book a Rollout Strategy Session: a 60-minute
-one-to-one video call with Steve Buckner to work through their rollout
-plan, pilots or board case. It costs $150 per session, one-time, and is
-bought and booked in the members area after signing in; it is not sold
-separately. Sessions are limited to four a month, one a day. If you can't book a
-time within 30 days of paying, or you cancel at least 24 hours before
-the session, you get a full refund.
+Yes. Anyone can book a free 30-minute call with Steve from the Custom AI
+at Work page (https://airolloutframework.com/company-branded-ai-
+training#quote). It is the one way to talk to us one-to-one.
 
 **Does the Executive Suite include any AI at Work training?**
 Yes. Every Executive Suite includes one seat of AI at Work, our
@@ -188,9 +180,10 @@ and the email you purchased with, and we'll add your access, usually
 within a day.
 
 **How is the Executive Suite different from the Framework?**
-The $99 framework is the complete 90-day system for leading an AI
-rollout. The Executive Suite is for the leader who also has to take the
-programme to a board or leadership team: it adds the investment case,
-the ROI model, a full set of AI policy templates and department-by-
-department plans. The policy templates are not legal advice and should
-be reviewed by counsel before adoption.
+The framework is the 90-day system for leading an AI rollout, and it is
+no longer sold on its own: the Executive Suite includes the full
+framework course and adds what a leader needs to take the programme to a
+board or leadership team: the investment case, the ROI model, a full set
+of AI policy templates and department-by-department plans. The policy
+templates are not legal advice and should be reviewed by counsel before
+adoption.
