@@ -5,16 +5,6 @@ commit history, not a list of every commit, but the milestones that
 changed what the site says, how it's structured, or how discoverable
 it is.
 
-## 2026-12-15 (Release 3: one page per product, one header)
-
-- `/framework` is the Executive Suite page. It merges the former `/executive` page, opens with one "Get the Executive Suite" button that goes straight to checkout, and folds the kit details and the 13 tools into rows you open. `/executive`, `/executive/`, `/executive.html` and `/executive.md` redirect to it in one hop.
-- The home hero's primary button goes straight to checkout; the free assessment is a text link beside it. The home pricing card has one button and two links beneath.
-- One header on every public page (Executive Suite, AI at Work, Resources, About, Sign in, and a "Get the Executive Suite" button) and one nine-link footer in three columns (Products, Free, Company). `npm run check` now fails if a page drifts from it (`tools/check-header.py`).
-- The $200 Executive Suite upgrade is retired: page copy, checkout path and pricing doc. Framework-only owners from before Release 2 now see the full Executive Suite in their members area at no cost.
-- AI at Work shows its price right after the hero, and its overlapping sections are merged. Custom AI at Work shows "Setup starts at $995" in the hero, puts the instant quote right after it, and books the free call through Cal.com.
-- "Sign in" replaces "Member login"; the thank-you page is titled "Payment confirmed"; the contact form drops its topic menu; the refund answers name Custom AI at Work.
-- The MCP server is version 1.2.1: `get_pricing` links the Executive Suite at `/framework`.
-
 ## 2026-12-15 (Release 2: one offer, three prices)
 
 - Pricing is three prices: the Executive Suite at $249.99 (the full framework course, the Suite and one AI at Work seat), AI at Work seats at $9.99, and a 10-pack at $89.91 (pay for 9, get 10). The framework-only option, the previous Suite price, the Rollout Pack, the three seat tiers and the paid co-branding add-on are retired. Branding is $299 once at any company size.

@@ -31,7 +31,7 @@
   },
   {
     "question": "Is there a money-back guarantee?",
-    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Custom AI at Work orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Company-version orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
     "source_url": "https://airolloutframework.com/"
   },
   {
@@ -43,16 +43,6 @@
     "question": "How do I introduce AI to my team responsibly?",
     "answer": "Responsible AI introduction starts with three things before any tool goes live: defined guardrails (what's permitted and what isn't), assigned ownership (one named person accountable), and a measurable baseline. The AI Capability Rollout Framework builds all three into Stage 1 before your first pilot begins. That's what separates structured adoption from ungoverned experimentation.",
     "source_url": "https://airolloutframework.com/"
-  },
-  {
-    "question": "What is included in the Executive Suite?",
-    "answer": "The full AI Capability Rollout Framework course, plus the Board Briefing Pack (an 18-slide editable PowerPoint investment case), the AI ROI & Impact Calculator (a web tool), the AI Governance & Policy Kit (three editable Word templates: an acceptable use policy, data safety guidelines and a vendor assessment checklist), 90-day execution roadmaps for Sales, Operations, HR, Marketing and IT, the Rollout & Operations Kit (nine editable templates for running the rollout: data classification, enterprise AI tiers, shadow AI discovery, policy rollout, incident response, Microsoft Copilot readiness, vendor AI risk, AI champions and adoption tracking), the Executive Audio Masterclass (59 minutes of audio in 11 chaptered segments), the AI Glossary for Leaders (a 20-page PDF), the Leading Our AI Rollout deck (15 editable slides with speaker notes), and one seat of AI at Work, the 49-minute employee course.",
-    "source_url": "https://airolloutframework.com/framework"
-  },
-  {
-    "question": "Does the Executive Suite include any AI at Work training?",
-    "answer": "Yes. Every Executive Suite includes one seat of AI at Work, our 49-minute employee course, assigned to you so you can take it before rolling it out to your team. Seats for the rest of your team are on the AI at Work page.",
-    "source_url": "https://airolloutframework.com/framework"
   },
   {
     "question": "What exactly is inside the framework?",
@@ -102,42 +92,57 @@
   {
     "question": "What should an AI usage policy include?",
     "answer": "At minimum: its scope (people, tools and devices, including AI features inside existing software); a list of approved tools with a named owner; rules for which data may be used with which tools; concrete examples of acceptable and prohibited uses; human review before AI output is relied on or leaves the organization; a way to report mistakes quickly and without blame; and who owns the policy and when it is next reviewed. Keep it short and plain enough that a new hire knows what to do on their first day.",
-    "source_url": "https://airolloutframework.com/framework"
+    "source_url": "https://airolloutframework.com/executive"
   },
   {
     "question": "What makes a good AI governance policy template?",
     "answer": "A good AI governance policy template is specific enough to act on and honest about what it cannot decide for you. Look for concrete rules on data and approved tools rather than principles alone, clearly marked placeholders for the choices only your organization can make, guidance on those choices, and approval and review steps. It should also say plainly that it is a template, not legal advice, and send you to counsel for anything that depends on your jurisdiction or industry.",
-    "source_url": "https://airolloutframework.com/framework"
+    "source_url": "https://airolloutframework.com/executive"
   },
   {
     "question": "What does a corporate AI policy example look like?",
     "answer": "A practical corporate AI policy is usually a small set of documents rather than one. An acceptable use policy that every employee reads and signs; data guidelines that say which information can go into which AI tool; and a vendor assessment process that decides how a tool becomes approved. The AI Governance & Policy Kit in the Executive Suite follows that structure, as three editable Word templates designed to be adopted together.",
-    "source_url": "https://airolloutframework.com/framework"
+    "source_url": "https://airolloutframework.com/executive"
   },
   {
     "question": "Can I use a generative AI policy template as-is?",
     "answer": "No, and a template that suggests otherwise should worry you. Every organization has to decide which tools it approves, how it classifies its data, who owns the policy and what its legal obligations are in its own jurisdiction and industry. A good template makes those decisions quick by marking each one, but you still make them, and qualified counsel should review the adapted policy before you adopt it.",
-    "source_url": "https://airolloutframework.com/framework"
+    "source_url": "https://airolloutframework.com/executive"
   },
   {
     "question": "What kind of AI training is available for leaders?",
     "answer": "Broadly three kinds. University executive education programs cover AI strategy over several days or weeks. Short introductory online courses build general AI literacy. And practical, self-paced programs are built around leading a real rollout. The AI Capability Rollout Framework is the practical kind: AI training for executives and managers who need to move from talk to execution, with video guidance through a 90-day, stage-gated rollout. The Executive Suite adds a 59-minute audio masterclass and the tools to present the programme to a board or leadership team.",
-    "source_url": "https://airolloutframework.com/framework"
+    "source_url": "https://airolloutframework.com/executive"
   },
   {
-    "question": "I already own the framework. Do I need to upgrade?",
-    "answer": "You don't need to. If you bought the framework on its own before it became part of the Executive Suite, the full Executive Suite is now in your members area at no extra cost. Sign in with the email you bought it with.",
-    "source_url": "https://airolloutframework.com/framework"
+    "question": "What is included in the Executive Suite?",
+    "answer": "The full AI Capability Rollout Framework course, plus the Board Briefing Pack (an 18-slide editable PowerPoint investment case), the AI ROI & Impact Calculator (a web tool), the AI Governance & Policy Kit (three editable Word templates: an acceptable use policy, data safety guidelines and a vendor assessment checklist), 90-day execution roadmaps for Sales, Operations, HR, Marketing and IT, the Rollout & Operations Kit (nine editable templates for running the rollout: data classification, enterprise AI tiers, shadow AI discovery, policy rollout, incident response, Microsoft Copilot readiness, vendor AI risk, AI champions and adoption tracking), the Executive Audio Masterclass (59 minutes of audio in 11 chaptered segments), the AI Glossary for Leaders (a 20-page PDF), the Leading Our AI Rollout deck (15 editable slides with speaker notes), and one seat of AI at Work, the 49-minute employee course.",
+    "source_url": "https://airolloutframework.com/executive"
+  },
+  {
+    "question": "Does the Executive Suite include any AI at Work training?",
+    "answer": "Yes. Every Executive Suite includes one seat of AI at Work, our 49-minute employee course, assigned to you so you can take it before rolling it out to your team. Seats for the rest of your team are on the AI at Work page.",
+    "source_url": "https://airolloutframework.com/executive"
+  },
+  {
+    "question": "I already own the framework. Can I upgrade?",
+    "answer": "Yes. If you bought the framework on its own before it became part of the Executive Suite, sign in to the members area with the email you bought it with and choose the upgrade there. It appears in your members area as soon as payment completes.",
+    "source_url": "https://airolloutframework.com/executive"
   },
   {
     "question": "Is the AI policy template kit legal advice?",
     "answer": "No. The templates are a starting point for general information. They are deliberately jurisdiction-neutral, so where laws vary they use marked placeholders instead of naming specific regulations. Every template says so on its first page and in its footer. Have qualified legal counsel review your adapted policies before you adopt them.",
-    "source_url": "https://airolloutframework.com/framework"
+    "source_url": "https://airolloutframework.com/executive"
   },
   {
     "question": "Does the AI ROI calculator use industry benchmarks?",
     "answer": "No. It calculates from your own inputs: people in scope, hourly cost, hours saved and adoption for each department, and your programme costs. It comes pre-filled with a deliberately conservative example so you can see how it works. Use hours saved measured in your own pilot, and apply the confidence adjustment so the case you present is one you can defend.",
-    "source_url": "https://airolloutframework.com/framework"
+    "source_url": "https://airolloutframework.com/executive"
+  },
+  {
+    "question": "Is there a money-back guarantee on the Executive Suite?",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. The same applies to the upgrade.",
+    "source_url": "https://airolloutframework.com/executive"
   },
   {
     "question": "What should AI training for employees cover?",
@@ -381,7 +386,7 @@
   },
   {
     "question": "Can I get a refund?",
-    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Custom AI at Work orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Company-version orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
     "source_url": "https://airolloutframework.com/contact"
   },
   {
