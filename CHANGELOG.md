@@ -5,12 +5,21 @@ commit history, not a list of every commit, but the milestones that
 changed what the site says, how it's structured, or how discoverable
 it is.
 
+## 2026-12-16 (Release 4: ship-shape pass)
+
+- The stale "Do I need to upgrade?" question is gone from `/framework`, its FAQPage schema, its Markdown twin, `llms-full.txt` and `docs/qa-dataset.json` (22 questions remain).
+- `/free` and `/free/` redirect (301) to the free assessment at `/ai-readiness-score`.
+- One Custom AI at Work card (setup from $995, plus $9.99 per seat, with an instant quote and a free 30-minute call) sits under the Executive Suite card on the home page, under the seat pricing on `/employee-training` and before the FAQ on `/framework`. A slim one-line version is on `/resources/` and in the shared footer.
+- `/company-branded-ai-training` shows an illustrative branded welcome screen and, on phones, a sticky "Get my instant quote" bar that hides while the quote is on screen.
+- Seat checkout on `/enroll` is seats only. Branding ($299 once) is part of Custom AI at Work and billed with its setup; a quiet line under the seat total links there. The branding price, its Stripe price and the server-side handling are unchanged.
+- The course area (`/course/*`) uses the public navy and gold design: a progress hero ("N of 6 sections complete"), a vertical timeline with the two leadership gates, glow video frames, Mark complete and previous / next lesson links, and a grouped, searchable tools library with file-type icons. Progress is kept in the browser only and does not sync across devices. Lesson content, video sources, downloads and gating are unchanged.
+
 ## 2026-12-15 (Release 3: one page per product, one header)
 
 - `/framework` is the Executive Suite page. It merges the former `/executive` page, opens with one "Get the Executive Suite" button that goes straight to checkout, and folds the kit details and the 13 tools into rows you open. `/executive`, `/executive/`, `/executive.html` and `/executive.md` redirect to it in one hop.
 - The home hero's primary button goes straight to checkout; the free assessment is a text link beside it. The home pricing card has one button and two links beneath.
 - One header on every public page (Executive Suite, AI at Work, Resources, About, Sign in, and a "Get the Executive Suite" button) and one nine-link footer in three columns (Products, Free, Company). `npm run check` now fails if a page drifts from it (`tools/check-header.py`).
-- The $200 Executive Suite upgrade is retired: page copy, checkout path and pricing doc. Framework-only owners from before Release 2 now see the full Executive Suite in their members area at no cost.
+- One product page per offer: the separate upgrade path is gone from page copy, checkout and the pricing doc.
 - AI at Work shows its price right after the hero, and its overlapping sections are merged. Custom AI at Work shows "Setup starts at $995" in the hero, puts the instant quote right after it, and books the free call through Cal.com.
 - "Sign in" replaces "Member login"; the thank-you page is titled "Payment confirmed"; the contact form drops its topic menu; the refund answers name Custom AI at Work.
 - The MCP server is version 1.2.1: `get_pricing` links the Executive Suite at `/framework`.

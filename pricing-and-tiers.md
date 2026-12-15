@@ -6,9 +6,8 @@
 > `tools/check-price-drift.mjs` checks the pages against it.
 > On 2026-12-15 (Release 2) pricing was simplified to three prices: the
 > Executive Suite at $249.99, AI at Work seats at $9.99 and a 10-pack at
-> $89.91. The framework-only option, the previous Suite price, the
-> Rollout Pack, the three seat tiers, co-branding (and free co-branding at
-> 50+ seats) and the paid Rollout Strategy Session were retired. All
+> $89.91. Every earlier option, add-on, seat tier and paid call was
+> retired. All
 > custom work is now one product, Custom AI at Work, priced by an instant
 > quote. Earlier history is in `CHANGELOG.md`.
 > **Include this file in any future pricing-consistency audit sweep**,
@@ -80,21 +79,11 @@ running the rollout day to day
 
 Plus the **AI Capability Playbook** (Word, 5 pages): months 4 to 24
 after the first 90-day cycle. Since Release 2 the Playbook, the Champions
-& Team Routines Kit and the Scorecard go to every framework buyer,
-including legacy framework-only owners.
+& Team Routines Kit and the Scorecard go to every buyer.
 
 Everywhere except `/framework` and this file, the nine are listed as one
 item: "Rollout & Operations Kit (nine templates for running the
 rollout)", with the topic list in `api/framework.json`.
-
-### Framework-only owners (legacy)
-
-Buyers of the retired framework-only product now have the full
-Executive Suite at no cost: `productsOf()` in `netlify/lib/members.mjs`
-adds `executive` to any record that holds `framework`. The members-only
-upgrade was retired in release 3 (2026-12) and is no longer sold; the
-webhook still maps its price so a late-completing paid session grants
-access.
 
 ## AI at Work
 A 49-minute AI training course for every employee: seven modules, 10 PDF
@@ -108,7 +97,7 @@ completion certificate, and optional captions and transcripts.
 | **10-pack** | $89.91 (10 seats, pay for 9) |
 | **Order mix** | Orders fill with 10-packs first, then single seats. If the leftover singles would cost at least as much as a 10-pack (9 seats), they become one more 10-pack, so 9 seats cost $89.91 and the buyer gets 10 |
 | **Examples** | 1 seat = $9.99; 9 seats = $89.91 (10 seats); 25 seats = $229.77; 50 seats = $449.55 |
-| **Branding** | $299 once, the same at any company size: logo, company information and an intro in your words. A checkbox at checkout |
+| **Branding** | $299 once, the same at any company size: logo, company information and an intro in your words. Part of Custom AI at Work, billed with the setup; since release 4 it is not offered at seat checkout |
 | **Billing** | One-time payment |
 | **Order size** | No minimum; 1 to 500 seats per order |
 | **Guarantee** | 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund |
@@ -146,7 +135,7 @@ $229.77 = $4,018.77 in all.
 Checkout runs on-domain via Stripe, embedded on `/enroll`. The product
 is selected by a `product` query parameter: `/enroll` (or any unknown or
 retired product) sells the Executive Suite; `/enroll?product=ai-at-work`
-sells seats (the buyer picks the seat count and branding on our page;
+sells seats (the buyer picks the seat count on our page;
 the server re-derives the 10-packs and single seats and sends Stripe
 fixed line items). `/enroll?product=team-training` (the retired
 Learning Path bundle) redirects to `/employee-training`. If the embedded
