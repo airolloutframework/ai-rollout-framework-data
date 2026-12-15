@@ -5,6 +5,14 @@ commit history, not a list of every commit, but the milestones that
 changed what the site says, how it's structured, or how discoverable
 it is.
 
+## 2026-12-14 (one connected framework in the members area)
+
+- The members area shows the framework on one page: one 90-day cycle with two leadership gates, and three horizons (Launch, days 1–90; Advance, months 4–12; Sustain, year two onward). The Executive Suite section is arranged by horizon and job instead of by file type, with four entry points by maturity, an "I need to…" jump list, and a "use it when" line and length on every file. The Rollout Strategy Session is described as a quarterly capability review (same price and checkout).
+- The course links each lesson to the Executive Suite files that go with it (shown only to Suite members; framework-only members see a one-line pointer), and Stage 3 gains a text lesson, "Beyond Day 90". The tools page maps the course's short pillar names to the four public pillar names.
+- `/framework` lists the real tools in each of the four modules, replacing twelve descriptive names that did not match a file. Two policy articles no longer say the framework includes a policy starter template; the policy templates are in the Executive Suite.
+- The public course outline PDF no longer mentions a mid-point check-in call.
+- The Leading Our AI Rollout deck uses the framework's stage names (slide 6) and maps the data traffic light to the four data classes, with Red allowed only in tools the policy approves (slide 7).
+
 ## 2026-12-05 (company version of AI at Work)
 
 - New page `/company-branded-ai-training`: AI at Work built around one company's rules (logo, a welcome video on its AI acceptable use policy and approved tools, its policy file, prompt packs for three departments). Starts at $995 setup, plus seats. It replaces "full customization is quoted after a short conversation" everywhere. Inquiries use a new Netlify form, `company-training-inquiry`.
