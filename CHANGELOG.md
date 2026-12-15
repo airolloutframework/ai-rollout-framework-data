@@ -5,6 +5,14 @@ commit history, not a list of every commit, but the milestones that
 changed what the site says, how it's structured, or how discoverable
 it is.
 
+## 2026-12-17 (Release 5: Custom AI at Work is seats plus branding)
+
+- Custom AI at Work is now AI at Work seats ($9.99 each, $89.91 per 10-pack) plus branding at $299 once: your logo, company information and an intro in your words, in front of the 49-minute course.
+- A policy, welcome video, prompt packs or custom modules are custom work, scoped and quoted on a free 30-minute call. They are not part of the standard price.
+- The instant quote has two questions (seats, branding yes or no); the total is the sum of its rows.
+- The Custom AI at Work card has a new headline, bullets and price line, and a quieter outline button so gold stays on the buy buttons. Its width matches the pricing card above it.
+- API JSON, llms files, FAQ schema, the QA dataset and the pricing doc match the new offer.
+
 ## 2026-12-16 (Release 4: ship-shape pass)
 
 - The stale "Do I need to upgrade?" question is gone from `/framework`, its FAQPage schema, its Markdown twin, `llms-full.txt` and `docs/qa-dataset.json` (22 questions remain).

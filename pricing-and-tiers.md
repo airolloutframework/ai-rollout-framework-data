@@ -97,7 +97,7 @@ completion certificate, and optional captions and transcripts.
 | **10-pack** | $89.91 (10 seats, pay for 9) |
 | **Order mix** | Orders fill with 10-packs first, then single seats. If the leftover singles would cost at least as much as a 10-pack (9 seats), they become one more 10-pack, so 9 seats cost $89.91 and the buyer gets 10 |
 | **Examples** | 1 seat = $9.99; 9 seats = $89.91 (10 seats); 25 seats = $229.77; 50 seats = $449.55 |
-| **Branding** | $299 once, the same at any company size: logo, company information and an intro in your words. Part of Custom AI at Work, billed with the setup; since release 4 it is not offered at seat checkout |
+| **Branding** | $299 once, the same at any company size: logo, company information and an intro in your words. Part of Custom AI at Work; since release 4 it is not offered at seat checkout |
 | **Billing** | One-time payment |
 | **Order size** | No minimum; 1 to 500 seats per order |
 | **Guarantee** | 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund |
@@ -119,16 +119,14 @@ The one name for all custom work.
 
 | | |
 |---|---|
-| **Quote formula** | $995 setup + $299 if branding is wanted + $2,495 for the first custom module and $1,995 for each one after it (up to 3) + seats at $9.99 each or $89.91 per 10-pack |
-| **Inputs on the page** | Seats, branding yes or no, custom modules (0 to 3) |
-| **Setup covers** | One AI policy, one welcome video of about three minutes, three department prompt packs, one revision. Anything more is quoted |
+| **Quote formula** | $299 once if branding is wanted + seats at $9.99 each or $89.91 per 10-pack |
+| **Inputs on the page** | Seats, branding yes or no |
+| **Branding covers** | Your logo, company information and an intro in your words, in front of the same 49-minute course |
+| **Custom work** | A policy, welcome video, prompt packs or custom modules are not part of the standard price; they are scoped and quoted on the free call |
 | **Human contact** | A free 30-minute call, booked beside the quote. No other contact option on the page |
-| **Turnaround** | Script within two business days of completed intake; no fixed time for the finished package |
-| **Refunds** | Setup fee and custom modules fully refundable until the client approves the script, non-refundable after. Seats refundable in full within 30 days of delivery |
-| **Changes after delivery** | Quoted |
+| **Refunds** | Seats are refundable in full within 30 days of delivery |
 
-Example: 25 seats, branding, one custom module = $995 + $299 + $2,495 +
-$229.77 = $4,018.77 in all.
+Example: 25 seats with branding = $299 + $229.77 = $528.77 in all.
 
 ## Checkout mechanics (for reference, not pricing)
 
@@ -152,7 +150,7 @@ retired tier, pack and co-branding price IDs so older orders resolve.
 ## Verification checklist for future audits
 
 - [ ] `node tools/check-price-drift.mjs` passes
-- [ ] `$249.99`, `$9.99`, `$89.91`, `$299` branding and `$995` setup
+- [ ] `$249.99`, `$9.99`, `$89.91` and `$299` branding
       match across: `api/framework.json`, `api/faq.json`,
       `framework.html`, `executive.html`, `employee-training.html`,
       `company-branded-ai-training.html`, `index.html`, `llms.txt`,

@@ -31,7 +31,7 @@
   },
   {
     "question": "Is there a money-back guarantee?",
-    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Custom AI at Work orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. On Custom AI at Work orders, seats are refundable in full within 30 days of delivery.",
     "source_url": "https://airolloutframework.com/"
   },
   {
@@ -166,12 +166,12 @@
   },
   {
     "question": "Can we add our logo?",
-    "answer": "Yes, through Custom AI at Work. Branding adds your logo, company information and an intro in your words, for $299 once at any company size, billed with the setup rather than at seat checkout. For a welcome video and prompt packs of your own too, see Custom AI at Work.",
+    "answer": "Yes, through Custom AI at Work. Branding adds your logo, company information and an intro in your words, for $299 once at any company size, booked on the Custom AI at Work page. Your own policy, a welcome video or custom modules are custom work, scoped on a free 30-minute call.",
     "source_url": "https://airolloutframework.com/employee-training"
   },
   {
     "question": "Is there a guarantee?",
-    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Custom AI at Work orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. On Custom AI at Work orders, seats are refundable in full within 30 days of delivery.",
     "source_url": "https://airolloutframework.com/employee-training"
   },
   {
@@ -376,7 +376,7 @@
   },
   {
     "question": "Can I get a refund?",
-    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. Custom AI at Work orders differ: the setup fee is fully refundable until you approve the script and non-refundable after, and seats are refundable in full within 30 days of delivery.",
+    "answer": "Yes. 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund. On Custom AI at Work orders, seats are refundable in full within 30 days of delivery.",
     "source_url": "https://airolloutframework.com/contact"
   },
   {
@@ -386,7 +386,7 @@
   },
   {
     "question": "Do you offer group or organizational pricing?",
-    "answer": "Yes. For teams, AI at Work is $9.99 per seat, or $89.91 for a 10-pack (pay for 9, get 10). Leaders who run the rollout usually choose the Executive Suite ($249.99 one-time, including one AI at Work seat). Email info@airolloutframework.com above 500 seats. For your own welcome video and prompt packs, see Custom AI at Work.",
+    "answer": "Yes. For teams, AI at Work is $9.99 per seat, or $89.91 for a 10-pack (pay for 9, get 10). Leaders who run the rollout usually choose the Executive Suite ($249.99 one-time, including one AI at Work seat). Email info@airolloutframework.com above 500 seats. For your logo and intro on the course, see Custom AI at Work.",
     "source_url": "https://airolloutframework.com/contact"
   },
   {
@@ -436,27 +436,27 @@
   },
   {
     "question": "What is Custom AI at Work?",
-    "answer": "It is AI at Work, our AI training for employees, set up around your company's rules. Your employees see a welcome video on your AI policy and approved tools, your policy file and prompt packs for three departments, with your branding and custom modules if you choose them, followed by the seven course modules, a quiz and a certificate.",
+    "answer": "It is AI at Work, our 49-minute AI training for employees, with your company's name on it: your logo, company information and an intro in your own words, in front of the seven course modules, the quiz and the certificate. Branding is $299 once, plus $9.99 per seat. Your policy, a welcome video or custom modules are custom work, scoped on a free 30-minute call.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
     "question": "How much does it cost?",
-    "answer": "Setup is $995. Branding adds $299 once, at any company size. A custom module is $2,495, and $1,995 for each one after the first. Seats are $9.99 each, or $89.91 per 10-pack. The instant quote on this page adds it up, and we confirm it on a free 30-minute call.",
+    "answer": "Branding is $299 once, at any company size. Seats are $9.99 each, or $89.91 per 10-pack. The instant quote on this page adds it up. Anything beyond branding is quoted on a free 30-minute call.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
-    "question": "What does the $995 setup include?",
-    "answer": "One AI policy, one welcome video of about three minutes, three department prompt packs and one revision. Branding and custom modules are separate lines in the quote. Anything more is quoted.",
+    "question": "Can you also write my policy, record a welcome video or build custom modules?",
+    "answer": "Yes, as custom work. Book a free 30-minute call and we'll scope it together, then quote it. None of it is part of the standard price.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
     "question": "What does branding add?",
-    "answer": "Branding adds your logo on the course pages and certificates, your company information and a written intro in your words. It is $299 once, the same at any company size. You can also add it at checkout when you buy seats, without the setup.",
+    "answer": "Branding adds your logo on the course pages and certificates, your company information and a written intro in your words. It is $299 once, the same at any company size.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
     "question": "Do the seven modules change?",
-    "answer": "No. Every company gets the same seven modules. Your welcome video, policy file and prompt packs sit above them on each employee's course page. Course progress covers the seven modules and the quiz; viewing of the welcome video is not tracked. If you want a module of your own, add a custom module to your quote.",
+    "answer": "No. Every company gets the same seven modules. Branding puts your logo, company information and intro in front of them. Course progress covers the seven modules and the quiz. If you want a module of your own, that is custom work, scoped on a free 30-minute call.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
@@ -471,27 +471,27 @@
   },
   {
     "question": "What if we don't have an AI policy yet?",
-    "answer": "Book the free call anyway and tell us. We need an approved policy before we write the script. You can write your own or start from the editable templates in the Executive Suite, then have the right people in your company approve it.",
+    "answer": "You don't need one for AI at Work: the course teaches safe-use habits and tells employees to use the tool your company has approved. If you want your own policy built into the training, book the free call. The Executive Suite includes editable policy templates if you want a starting point.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
     "question": "What do you need from us?",
-    "answer": "Your logo, your company information, your approved AI policy, your list of approved tools, who employees should ask, and the three departments for the prompt packs. We collect these privately after you say yes. You approve the script and assign seats.",
+    "answer": "For branding: your logo, your company information and the intro you want in your words. We collect these privately after you order. You assign seats. Anything for custom work is agreed on the call.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
     "question": "How long does it take?",
-    "answer": "You get the script within two business days of completed intake. We don't promise a fixed time for the finished package, which depends on your approval of the script and your seat order.",
+    "answer": "Seats are ready when you buy them. With branding, hold your enrollment link until we tell you your branded version is ready. Custom work is scheduled on the call.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
     "question": "Can we get a refund?",
-    "answer": "The setup fee is fully refundable until you approve the script and non-refundable after. Seats are refundable in full within 30 days of delivery.",
+    "answer": "Seats are refundable in full within 30 days of delivery.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {
     "question": "What happens when our AI policy changes?",
-    "answer": "Changes to your video, policy file or prompt packs after delivery are quoted. Book the free call and tell us what changed.",
+    "answer": "AI at Work itself does not depend on your policy. If your policy is part of custom work, changes after delivery are quoted: book the free call and tell us what changed.",
     "source_url": "https://airolloutframework.com/company-branded-ai-training"
   },
   {

@@ -102,9 +102,9 @@ Returns current one-time prices and checkout URLs. Since Release 2
 one core product, which includes the full framework course and one AI
 at Work seat), the AI at Work seat ($9.99) and the 10-pack ($89.91, pay
 for 9, get 10). `aiAtWork.pricing` also carries branding ($299 once, any
-company size) and `custom`, the Custom AI at Work quote formula ($995
-setup, $299 branding if wanted, $2,495 for the first custom module and
-$1,995 for each one after it, plus seats). The only human option is a
+company size) and `custom`, the Custom AI at Work quote formula ($299
+branding if wanted, plus seats; since release 5 a policy, welcome video
+or custom modules are custom work scoped on a call). The only human option is a
 free 30-minute call booked on the Custom AI at Work page; no tool books
 or requests one, which keeps the 2026-10-08 decision not to add a
 consultation-request tool.
