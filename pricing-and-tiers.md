@@ -38,7 +38,7 @@ upward.
 | **Includes** | One AI at Work seat for the buyer, assigned automatically |
 | **Guarantee** | 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund |
 | **Checkout** | [airolloutframework.com/enroll](https://airolloutframework.com/enroll) (the default) or `/enroll?product=executive` |
-| **Landing page** | [airolloutframework.com/executive](https://airolloutframework.com/executive) |
+| **Landing page** | [airolloutframework.com/framework](https://airolloutframework.com/framework) |
 | **Free entry point** | [AI Readiness Score](https://airolloutframework.com/ai-readiness-score) (free, 3–5 min) |
 
 Includes the full 90-day framework course and its 13 tools, plus: the
@@ -83,17 +83,18 @@ after the first 90-day cycle. Since Release 2 the Playbook, the Champions
 & Team Routines Kit and the Scorecard go to every framework buyer,
 including legacy framework-only owners.
 
-Everywhere except `/executive` and this file, the nine are listed as one
+Everywhere except `/framework` and this file, the nine are listed as one
 item: "Rollout & Operations Kit (nine templates for running the
 rollout)", with the topic list in `api/framework.json`.
 
-### Members-only upgrade (legacy)
+### Framework-only owners (legacy)
 
-Buyers of the retired framework-only product can still upgrade from
-the members area (`/enroll?product=executive-upgrade`; the server sells
-it only to a signed-in framework owner). The price is whatever
-`STRIPE_EXECUTIVE_UPGRADE_PRICE_ID` points at. It is not shown on any
-public page.
+Buyers of the retired framework-only product now have the full
+Executive Suite at no cost: `productsOf()` in `netlify/lib/members.mjs`
+adds `executive` to any record that holds `framework`. The members-only
+upgrade was retired in release 3 (2026-12) and is no longer sold; the
+webhook still maps its price so a late-completing paid session grants
+access.
 
 ## AI at Work
 A 49-minute AI training course for every employee: seven modules, 10 PDF
@@ -147,8 +148,7 @@ is selected by a `product` query parameter: `/enroll` (or any unknown or
 retired product) sells the Executive Suite; `/enroll?product=ai-at-work`
 sells seats (the buyer picks the seat count and branding on our page;
 the server re-derives the 10-packs and single seats and sends Stripe
-fixed line items); `/enroll?product=executive-upgrade` is the
-members-only upgrade. `/enroll?product=team-training` (the retired
+fixed line items). `/enroll?product=team-training` (the retired
 Learning Path bundle) redirects to `/employee-training`. If the embedded
 Stripe session fails to initialize, a hosted-checkout fallback is used
 automatically: both paths route through `airolloutframework.com`, never

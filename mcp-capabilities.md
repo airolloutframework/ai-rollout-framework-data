@@ -25,7 +25,7 @@ Content-Type: application/json
 - **CORS:** `Access-Control-Allow-Origin: *`; allowed request headers
   `Content-Type`, `Mcp-Session-Id`, `MCP-Protocol-Version`
 - **Protocol versions supported:** `2025-06-18`, `2025-03-26`, `2024-11-05`
-- **Server info:** `{ "name": "ai-rollout-framework", "version": "1.2.0" }`
+- **Server info:** `{ "name": "ai-rollout-framework", "version": "1.2.1" }`
 - **Instructions:** `initialize` returns an `instructions` string that tells
   a client the content is public, which tools are read-only, and that
   `email_me_the_kit` is the only tool that writes and needs the user's
@@ -46,7 +46,7 @@ Content-Type: application/json
 {"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","clientInfo":{"name":"example-client","version":"1.0"}}}
 
 // Response
-{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"ai-rollout-framework","version":"1.2.0"},"instructions":"Public information about the AI Capability Rollout Framework, a 90-day AI adoption system for managers and directors at small and mid-sized organizations. No authentication. Every tool returns only published, public content: no scoring internals, answer keys or members-only material. Eight tools are read-only lookups or calculations. assess_ai_readiness scores answers the user gives you and returns a readiness stage and a next step; ask the user each question and never guess answers. get_seat_quote calculates a price and takes no order. email_me_the_kit is the only tool that writes: it adds an address to a mailing list and emails the free Briefing Kit, so call it only after the user has asked for the kit by email, given their address and agreed to be emailed. No tool takes payment; purchases happen on airolloutframework.com. No tool books or requests a call: the only human option is a free 30-minute call booked on the Custom AI at Work page."}}
+{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"ai-rollout-framework","version":"1.2.1"},"instructions":"Public information about the AI Capability Rollout Framework, a 90-day AI adoption system for managers and directors at small and mid-sized organizations. No authentication. Every tool returns only published, public content: no scoring internals, answer keys or members-only material. Eight tools are read-only lookups or calculations. assess_ai_readiness scores answers the user gives you and returns a readiness stage and a next step; ask the user each question and never guess answers. get_seat_quote calculates a price and takes no order. email_me_the_kit is the only tool that writes: it adds an address to a mailing list and emails the free Briefing Kit, so call it only after the user has asked for the kit by email, given their address and agreed to be emailed. No tool takes payment; purchases happen on airolloutframework.com. No tool books or requests a call: the only human option is a free 30-minute call booked on the Custom AI at Work page."}}
 ```
 
 Follow with `notifications/initialized` (a notification: send it with no
@@ -68,7 +68,7 @@ hints:
 Links to site pages that tools return carry `?ref=mcp` (or `&ref=mcp`), so
 visits that start from an agent can be measured. Only pages that ignore
 unknown parameters and declare a self-referencing canonical are tagged:
-`/ai-readiness-score`, `/executive`, `/employee-training`, `/framework`,
+`/ai-readiness-score`, `/framework`, `/employee-training`, `/framework`,
 `/enroll` and `/downloads`. PDFs, Markdown files and API URLs are never
 tagged.
 
@@ -169,7 +169,7 @@ all-4 answers):
 {
   "stage": "Operational Readiness",
   "recommendation": "Formalize what works before you expand it. Document your pilot results, put one AI policy in place for every team, and take an investment case to leadership before scaling. ...",
-  "learnMore": "https://airolloutframework.com/executive?ref=mcp",
+  "learnMore": "https://airolloutframework.com/framework?ref=mcp",
   "fullAssessment": {
     "url": "https://airolloutframework.com/ai-readiness-score?ref=mcp",
     "note": "The free full assessment on the site takes 3-5 minutes and includes a personalized PDF."
@@ -180,7 +180,7 @@ all-4 answers):
 Possible `stage` values: **Early Exploration**, **Developing Capability**,
 **Operational Readiness**: the exact three stages used on the live site.
 `learnMore` follows the site's per-stage next step (1.1.5 and later):
-`/framework` for Early Exploration, `/executive` for the other two.
+`/framework` for Early Exploration, `/framework` for the other two.
 
 **What this tool deliberately does not return:** a numeric score, a
 per-pillar breakdown, the raw answer total, or any scoring
