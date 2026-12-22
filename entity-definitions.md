@@ -44,7 +44,7 @@ Capability**, or **Operational Readiness**.
 The model an organization uses to structure AI adoption: it defines
 the dimensions readiness is measured on and the stages an organization
 moves through as it matures. The framework is the map; an assessment
-is how you locate yourself on it. The AI Capability Rollout Framework
+is how you locate yourself on it. The AI Rollout Framework
 is AI Rollout Framework's specific 90-day system built on this concept.
 
 ## AI readiness audit

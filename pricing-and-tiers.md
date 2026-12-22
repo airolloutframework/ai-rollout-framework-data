@@ -5,7 +5,7 @@
 > `get_pricing` tool reads it directly); this file mirrors it, and
 > `tools/check-price-drift.mjs` checks the pages against it.
 > On 2026-12-15 (Release 2) pricing was simplified to three prices: the
-> Executive Suite at $249.99, AI at Work seats at $9.99 and a 10-pack at
+> AI Rollout Framework at $249.99, AI at Work seats at $9.99 and a 10-pack at
 > $89.91. Every earlier option, add-on, seat tier and paid call was
 > retired. All
 > custom work is now one product, Custom AI at Work, priced by an instant
@@ -17,15 +17,15 @@
 
 | Product | Price |
 |---|---|
-| Executive Suite | $249.99 one-time |
+| AI Rollout Framework | $249.99 one-time |
 | AI at Work seat | $9.99 each |
 | AI at Work 10-pack | $89.91 (pay for 9, get 10) |
 
 Branding ($299 once) and Custom AI at Work (quoted) are options, not
 products in their own right.
 
-## Executive Suite
-The one core product: the full AI Capability Rollout Framework course,
+## AI Rollout Framework
+The one core product: the full 90-day course,
 plus the board-level layer for leaders who need to present AI adoption
 upward.
 
@@ -33,7 +33,7 @@ upward.
 |---|---|
 | **Price** | $249.99 USD |
 | **Billing** | One-time payment |
-| **Access** | Lifetime: the full framework course and tools, the Executive Suite, and future Executive Suite additions |
+| **Access** | Lifetime: the full framework course and tools, and future additions |
 | **Includes** | One AI at Work seat for the buyer, assigned automatically |
 | **Guarantee** | 30-day money-back guarantee: email info@airolloutframework.com within 30 days for a full refund |
 | **Checkout** | [airolloutframework.com/enroll](https://airolloutframework.com/enroll) (the default) or `/enroll?product=executive` |
@@ -77,7 +77,7 @@ running the rollout day to day
    sentiment, team habits each quarter and a running backlog of AI ideas
    by level, with a check against your ROI assumptions.
 
-Plus the **AI Capability Playbook** (Word, 5 pages): months 4 to 24
+Plus the **Capability Playbook** (Word, 5 pages): months 4 to 24
 after the first 90-day cycle. Since Release 2 the Playbook, the Champions
 & Team Routines Kit and the Scorecard go to every buyer.
 
@@ -108,7 +108,7 @@ completion certificate, and optional captions and transcripts.
 The buyer manages seats on a seat page (enrollment link, allowed email
 domains, employee progress). Buying seats does not use one: a buyer who
 wants to take the course claims a seat on the seat page. The exception
-is the seat included with the Executive Suite, which is assigned to the
+is the seat included with the AI Rollout Framework, which is assigned to the
 buyer automatically and counts as used.
 
 ### Custom AI at Work
@@ -132,7 +132,7 @@ Example: 25 seats with branding = $299 + $229.77 = $528.77 in all.
 
 Checkout runs on-domain via Stripe, embedded on `/enroll`. The product
 is selected by a `product` query parameter: `/enroll` (or any unknown or
-retired product) sells the Executive Suite; `/enroll?product=ai-at-work`
+retired product) sells the AI Rollout Framework; `/enroll?product=ai-at-work`
 sells seats (the buyer picks the seat count on our page;
 the server re-derives the 10-packs and single seats and sends Stripe
 fixed line items). `/enroll?product=team-training` (the retired

@@ -2,9 +2,9 @@
 
 Source: [airolloutframework.com/about](https://airolloutframework.com/about)
 
-## Steve Buckner: Creator, AI Capability Rollout Framework
+## Steve Buckner: Creator, AI Rollout Framework
 
-**Role:** Founder; creator of the AI Capability Rollout Framework; host
+**Role:** Founder; creator of the AI Rollout Framework; host
 of *The AI Rollout Podcast*
 **Job title:** Cloud Systems Engineer
 **Profile:** [airolloutframework.com/about](https://airolloutframework.com/about)
@@ -47,7 +47,7 @@ organizational communications, customer education.
 ## The organization
 
 **Name:** AI Rollout Framework
-**Legal / alternate name:** AI Capability Rollout Framework
+**Legal / alternate name:** AI Rollout Framework
 **Founded:** 2006
 **Contact:** info@airolloutframework.com
 **Site:** [airolloutframework.com](https://airolloutframework.com)
@@ -68,7 +68,7 @@ organizational communications, customer education.
 
 AI Rollout Framework provides structured AI adoption resources for
 managers and directors at small and mid-sized organizations: the
-company behind the AI Capability Rollout Framework, AI at Work (the
+company behind the AI Rollout Framework, AI at Work (the
 employee AI training course), and The AI Rollout Podcast.
 
 ### Origin and continuity
@@ -76,4 +76,4 @@ employee AI training course), and The AI Rollout Podcast.
 Steve Buckner founded a technology services practice in 2006, an IT
 consulting and training business. AI Rollout Framework continues that
 work under a new, exact-match brand and domain, built specifically
-around AI capability rollout rather than general IT services.
+around AI rollout rather than general IT services.

@@ -97,11 +97,13 @@ connect directly to the business outcomes leadership cares about.
 *Source: [ai-implementation-roadmap](https://airolloutframework.com/ai-implementation-roadmap)*
 
 **What is the 30% rule in AI?**
-A rule of thumb that AI should handle roughly 70% of repetitive,
-data-heavy work while people keep the remaining ~30% for judgment,
-oversight, and decisions. It's a guideline, not a regulation: a
-reminder that AI augments capability rather than removing the human
-accountability the governance layer depends on.
+There is no official standard called the 30% rule, and the split
+people quote varies, so ask for the source when you hear it. The
+useful idea behind it is a division of work: AI takes on repetitive,
+data-heavy tasks while people keep judgment, oversight and decisions.
+For a rollout that sets expectations: AI augments capability, it
+doesn't remove the human accountability your governance layer depends
+on.
 
 **What is the 10/20/70 rule for AI?**
 AI success comes roughly 10% from algorithms, 20% from technology and
@@ -110,20 +112,20 @@ capability-first, not technology-first, rollout.
 
 ## Product and enrollment
 
-**Is the AI Capability Rollout Framework a one-time purchase?**
-Yes. The framework is sold as the Executive Suite: $249.99 once, with
+**Is the AI Rollout Framework a one-time purchase?**
+Yes. The AI Rollout Framework is $249.99 once, with
 lifetime access to all current content and future updates. No
 subscription, no renewal fee. See [pricing-and-tiers.md](pricing-and-
 tiers.md).
 
 **Is there a money-back guarantee?**
-Yes. The Executive Suite ($249.99) and AI at Work seats carry the same
+Yes. The AI Rollout Framework ($249.99) and AI at Work seats carry the same
 30-day money-back guarantee: email info@airolloutframework.com within 30
 days for a full refund. On Custom AI at Work orders, seats are
 refundable in full within 30 days of delivery.
 
-**How is AI at Work different from the Framework?**
-The AI Capability Rollout Framework is a structured 90-day system for
+**How is AI at Work different from the AI Rollout Framework?**
+The AI Rollout Framework is a structured 90-day system for
 the manager or director leading organization-wide AI adoption
 governance, pilots, and measurement. AI at Work is the employee-facing
 companion: a 49-minute course that teaches every employee what's safe
@@ -144,11 +146,10 @@ https://airolloutframework.com/company-branded-ai-training
 **How does AI at Work seat pricing work?**
 $9.99 per seat, or $89.91 for a 10-pack (pay for 9, get 10). Orders fill
 with 10-packs first, then single seats. Branding is $299 once, the same
-at any company size. Every Executive Suite includes one seat.
+at any company size. Every AI Rollout Framework purchase includes one seat.
 
-**What is the Executive Suite and how much does it cost?**
-The Executive Suite is the one product we sell: the full AI Capability
-Rollout Framework course, plus the board-level layer: an editable Board
+**What is the AI Rollout Framework and how much does it cost?**
+The AI Rollout Framework is our product for the people leading the rollout: the full 90-day course, plus the board-level layer: an editable Board
 Briefing Pack, the AI ROI & Impact Calculator, the AI Governance &
 Policy Kit, 90-day department roadmaps, the Rollout & Operations Kit
 (nine templates for running the rollout), a 59-minute Executive Audio
@@ -158,13 +159,13 @@ of AI at Work, the 49-minute employee course. It costs $249.99 one-time,
 with lifetime access and a 30-day money-back guarantee. See [pricing-
 and-tiers.md](pricing-and-tiers.md).
 
-**Can Executive Suite members book time with Steve?**
+**Can AI Rollout Framework customers book time with Steve?**
 Yes. Anyone can book a free 30-minute call with Steve from the Custom AI
 at Work page (https://airolloutframework.com/company-branded-ai-
 training#quote). It is the one way to talk to us one-to-one.
 
-**Does the Executive Suite include any AI at Work training?**
-Yes. Every Executive Suite includes one seat of AI at Work, our
+**Does the AI Rollout Framework include any AI at Work training?**
+Yes. Every AI Rollout Framework purchase includes one seat of AI at Work, our
 49-minute employee course, assigned to you so you can take it before
 rolling it out to your team. Seats for the rest of your team are on
 the AI at Work page.
@@ -176,10 +177,9 @@ channels: email info@airolloutframework.com with your Discord username
 and the email you purchased with, and we'll add your access, usually
 within a day.
 
-**How is the Executive Suite different from the Framework?**
-The framework is the 90-day system for leading an AI rollout, and it is
-no longer sold on its own: the Executive Suite includes the full
-framework course and adds what a leader needs to take the programme to a
+**Is the framework course sold on its own?**
+No. The full framework course comes with the AI Rollout Framework, which
+adds what a leader needs to take the programme to a
 board or leadership team: the investment case, the ROI model, a full set
 of AI policy templates and department-by-department plans. The policy
 templates are not legal advice and should be reviewed by counsel before

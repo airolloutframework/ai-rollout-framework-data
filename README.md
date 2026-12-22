@@ -1,13 +1,12 @@
 # AI Rollout Framework: Knowledge Base
 
-This folder is the machine-readable knowledge base for the **AI Capability
-Rollout Framework**, published by AI Rollout Framework at
+This folder is the machine-readable knowledge base for the **AI Rollout Framework**, published by AI Rollout Framework at
 [airolloutframework.com](https://airolloutframework.com).
 
 **Signature line:** *Responsible AI adoption starts with capability, not
 technology.*
 
-The AI Capability Rollout Framework is a structured 90-day AI adoption
+The AI Rollout Framework is a structured 90-day AI adoption
 system for managers and directors at small and mid-sized organizations
 built for professionals responsible for workflows, teams, and outcomes,
 not for AI engineers. It moves an organization from scattered, ungoverned
@@ -68,16 +67,10 @@ schema):
   "@type": "Organization",
   "@id": "https://airolloutframework.com/#organization",
   "name": "AI Rollout Framework",
-  "legalName": "AI Rollout Framework",
-  "alternateName": "AI Capability Rollout Framework",
+  "alternateName": "AI Rollout Framework",
   "url": "https://airolloutframework.com/",
   "logo": "https://airolloutframework.com/android-chrome-512x512.png",
   "description": "Structured AI adoption resources for managers and directors at small and mid-sized organizations.",
-  "foundingDate": "2006",
-  "founder": [
-    {"@id": "https://airolloutframework.com/about#steve-buckner"},
-    {"@id": "https://airolloutframework.com/about#kate-buckner"}
-  ],
   "contactPoint": {
     "@type": "ContactPoint",
     "email": "info@airolloutframework.com",

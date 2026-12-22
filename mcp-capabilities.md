@@ -46,7 +46,7 @@ Content-Type: application/json
 {"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","clientInfo":{"name":"example-client","version":"1.0"}}}
 
 // Response
-{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"ai-rollout-framework","version":"1.2.1"},"instructions":"Public information about the AI Capability Rollout Framework, a 90-day AI adoption system for managers and directors at small and mid-sized organizations. No authentication. Every tool returns only published, public content: no scoring internals, answer keys or members-only material. Eight tools are read-only lookups or calculations. assess_ai_readiness scores answers the user gives you and returns a readiness stage and a next step; ask the user each question and never guess answers. get_seat_quote calculates a price and takes no order. email_me_the_kit is the only tool that writes: it adds an address to a mailing list and emails the free Briefing Kit, so call it only after the user has asked for the kit by email, given their address and agreed to be emailed. No tool takes payment; purchases happen on airolloutframework.com. No tool books or requests a call: the only human option is a free 30-minute call booked on the Custom AI at Work page."}}
+{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"ai-rollout-framework","version":"1.2.1"},"instructions":"Public information about the AI Rollout Framework, a 90-day AI adoption system for managers and directors at small and mid-sized organizations. No authentication. Every tool returns only published, public content: no scoring internals, answer keys or members-only material. Eight tools are read-only lookups or calculations. assess_ai_readiness scores answers the user gives you and returns a readiness stage and a next step; ask the user each question and never guess answers. get_seat_quote calculates a price and takes no order. email_me_the_kit is the only tool that writes: it adds an address to a mailing list and emails the free Briefing Kit, so call it only after the user has asked for the kit by email, given their address and agreed to be emailed. No tool takes payment; purchases happen on airolloutframework.com. No tool books or requests a call: the only human option is a free 30-minute call booked on the Custom AI at Work page."}}
 ```
 
 Follow with `notifications/initialized` (a notification: send it with no
@@ -84,7 +84,7 @@ from a free starting resource.
 
 Returns the framework's three phases, four capability pillars,
 positioning statement, the recommended offer with everything the
-Executive Suite includes (among them one AI at Work seat), the free
+AI Rollout Framework includes (among them one AI at Work seat), the free
 assessment, and the Discord community (page, invite link, channels and
 how customers unlock the members-only channels). Public facts only; no
 member data.
@@ -98,7 +98,7 @@ member data.
 ### 2. `get_pricing`
 
 Returns current one-time prices and checkout URLs. Since Release 2
-(2026-12-15) there are three prices: the Executive Suite ($249.99, the
+(2026-12-15) there are three prices: the AI Rollout Framework ($249.99, the
 one core product, which includes the full framework course and one AI
 at Work seat), the AI at Work seat ($9.99) and the 10-pack ($89.91, pay
 for 9, get 10). `aiAtWork.pricing` also carries branding ($299 once, any
@@ -136,7 +136,7 @@ Returns the public outline of AI at Work, the employee AI training
 course: the seven modules with titles, runtimes, descriptions and
 download names, what's included (quiz, certificate, tools, captions),
 the free preview, seat pricing ($9.99 a seat, $89.91 a 10-pack),
-branding, the seat every Executive Suite includes and the guarantee.
+branding, the seat every AI Rollout Framework includes and the guarantee.
 Public information only (no transcripts or quiz content). Sourced from
 `api/framework.json` (`aiAtWork`).
 
@@ -145,8 +145,10 @@ Public information only (no transcripts or quiz content). Sourced from
 ### 5. `search_knowledge_base`
 
 Keyword search across the knowledge base (methodology, definitions,
-positioning, changelog). Each result links to the full source document at
-its `/docs/*.md` URL.
+positioning, changelog) and the AI Rollout Podcast from Season 3, Episode
+12 onward. An exact phrase is tried first; if nothing contains it, entries
+with every meaningful word of the query are returned. Each result links to
+its source: a `/docs/*.md` file or a page on the site.
 
 **Input:** `{ "query": "<required keyword or phrase>" }`, calling
 without `query` returns a tool-level error (`isError: true`).
@@ -196,7 +198,7 @@ the site repo for the regression test.
 
 ### 7. `get_starter_kit` (title: Briefing Kit Info)
 
-Describes the free AI Capability Briefing Kit (a 10-page PDF) and how to
+Describes the free AI Rollout Briefing Kit (a 10-page PDF) and how to
 get it. It does not return the file or a link to it: the PDF is released
 through an email unlock on the downloads page, and `email_me_the_kit`
 delivers it by email.
@@ -206,7 +208,7 @@ delivers it by email.
 **Returns** (captured):
 ```json
 {
-  "name": "AI Capability Briefing Kit",
+  "name": "AI Rollout Briefing Kit",
   "format": "PDF",
   "pages": 10,
   "cost": "Free with an email address",
@@ -228,7 +230,7 @@ filled with as many 10-packs as fit, then single seats; when the
 leftover singles would cost at least as much as a 10-pack, they become
 one more 10-pack and `bonusSeatNote` says how many extra seats the buyer
 gets. The result also names Custom AI at Work (with its quote formula)
-and the Executive Suite as alternatives, the guarantee text, and a buy
+and the AI Rollout Framework as alternatives, the guarantee text, and a buy
 link. It does not take an order; the seat count is entered on the
 enrollment page.
 

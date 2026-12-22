@@ -5,6 +5,70 @@ commit history, not a list of every commit, but the milestones that
 changed what the site says, how it's structured, or how discoverable
 it is.
 
+## 2026-12-22 (site sweep follow-up)
+
+- Course lesson pages (`/course/*`) are sent by the server to signed-in members only. Before, the page text could be read in the source without signing in.
+- `robots.txt` no longer blocks pages marked noindex, so crawlers can see the noindex. AI crawler access is unchanged.
+- A report-only Content-Security-Policy header. It blocks nothing; violations go to the function log.
+- The AI Readiness Score retries if an email address cannot be saved, then says so and offers "Try again".
+- Organization schema no longer lists a founding date or founders. Shorter titles and descriptions on nine pages.
+- Wording: "the one product we sell", "New episodes weekly" and two mentions of keywords are gone. `/framework` links the two-page overview PDF.
+- 27 unused images removed, two large ones compressed.
+
+## 2026-12-22 (site sweep)
+
+- `/resources/` lists podcast episodes 12 to 16, newest first. `data/episodes.json` now also drives `/resources/`, its ItemList, the homepage "Latest" link, `rss.xml` and the MCP `search_knowledge_base` tool, so a new episode is one new entry in that file.
+- `search_knowledge_base` finds podcast episodes, "stage gate", "boring win" and the Discord community, and falls back to matching every word when no exact phrase matches.
+- Podcast schema: episodes 1 to 11 have episode numbers, the release dates of episodes 1, 2, 6 and 7 match the podcast feed, videos carry their YouTube upload time, and Spotify pages are no longer described as MP3 files. The 90-day overview video has its upload date and length.
+- The two-page overview PDF is now `/ai-rollout-framework-overview.pdf`; the old address redirects (301).
+- `sitemap.xml` dates are the last day each page's text changed. `tools/check-sitemap.py` (part of `npm run check`) checks that every public page is listed once.
+- Phone layout: three pages no longer scroll sideways, and list items on eleven guides no longer split into narrow columns. The contact form's error message is readable, form errors are announced to screen readers, and the downloads button is styled.
+- FAQ entries that compared the framework with itself after the product rename are reworded; duplicate entries in `api/framework.json` are gone.
+
+## 2026-12-22 (signed links for paid media)
+
+- Framework lessons, the audio masterclass and the retired Learning Path videos now play from four-hour, read-only signed links after the member check, as AI at Work already did. `js/media-resume.js` fetches a fresh link and resumes if one expires. With no session secret or storage key, nothing is served.
+- Public videos moved to their own container, `arf-public`: the homepage video, the free preview lesson and the sample company welcome.
+- The free preview on `/framework`, `/downloads` and `/start` is now course lesson I-1 (2:00), with captions and a matching transcript. It replaces two older videos that used a retired product name.
+- `/framework`: the "order of use" picture no longer shows a retired product name, and Stage 3 says "expand, refine, or hold", as the course does.
+
+## 2026-12-22 (homepage video)
+
+- The homepage has a new 1:58 overview video, "The AI Rollout Framework in Two Minutes", hosted as `arf-homepage-video.mp4`. It replaces the 2:22 video, whose audio still used retired product names. Captions, transcript, schema, `index.md` and the llms files match the new narration.
+- The video art is the same picture with the new running time (`images/arf-homepage-video.jpg`).
+
+## 2026-12-22 (Release B fixes)
+
+- `/privacy` and `/terms` are complete: no bracketed placeholders remain. The seller, data controller and copyright owner is Steve Buckner, a sole proprietor in Michigan; "AI Rollout Framework" is the product name, so `legalName` is gone from the Organization schema.
+- The Custom AI at Work branding fee is refundable if cancelled before the branded version is delivered, and not after. The branded page, `api/framework.json` and `/terms` say the same.
+- Visitors whose browser time zone is in Europe see a cookie banner; GA4 and Clarity load for them only after they accept, and "Cookie choices" in the footer reopens it. Both tags now load from `js/analytics.js` on every page.
+- `/learning-path` and everything under it redirects (301) to `/framework`. The `robots.txt` blocks on it are gone so crawlers can see the redirect.
+- The homepage video transcript and captions use the current product name; the video's audio still says the former one. Remaining old names in headings, keywords, the AI Glossary for Leaders and the audio sample's tags are replaced, and the line about working with a small number of organizations is removed.
+- Page 8 of the AI Rollout Briefing Kit no longer has text running over the edge of its three boxes.
+
+## 2026-12-21 (Release B, part 2: positioning)
+
+- The homepage has seven parts: the hero (primary button "Start with the Free Assessment", a text link to pricing), the overview video, "Why now" (a Copilot rollout, a leadership question, a customer's AI policy question, each tied to a file in the product), how it works, "A consultant, or this?" (structure only, no outside prices), proof (David S. and Craig B. verbatim, Steve's credentials, the NIST crosswalk as alignment, the podcast, deliverable samples, the guarantee), then pricing and the FAQ.
+- The "Start free" band, the credibility strip and the longer hero description moved to `/framework` (a "Start free" disclosure). `/framework` has "Who this is for, and not for." and shows four FAQ questions with the other 18 behind "More questions"; every answer stays in the page and in the FAQPage schema.
+- `api/framework.json` adds `audience`, `whyNow` and `comparedToConsultant`; the MCP `get_framework_overview` tool returns them. `llms.txt`, `llms-full.txt` and the Markdown twins describe the new page order.
+
+## 2026-12-21 (Release B, part 1: foundation)
+
+- One product name everywhere: "AI Rollout Framework" replaces "Executive Suite" and "AI Capability Rollout Framework" (the David S. testimonial and the spoken homepage video transcript stay verbatim). The free kit is the "AI Rollout Briefing Kit"; the old PDF address 301s to the new one.
+- The ten framework templates are the edited copies. The "AI Pilot Approval Two-Pager" is the "Pilot Approval Brief" (key `fw-pilot-approval-brief`). Decision words: Proceed, Proceed with conditions or Not yet before the pilot; Expand, Refine or Hold after it.
+- Old numbered course-video keys and the old `#lesson-N` anchor map are gone. `/podcast.xml`, the beginner PDFs in `/course-files/` and the two course-outline PDFs carrying old branding now return 404. The podcast feed is the Anchor feed.
+- New `/privacy` and `/terms` pages (drafts with bracketed placeholders), linked from the footer, checkout and every form.
+- The NIST AI RMF article has a sourced crosswalk of what the framework contains (alignment, not endorsement) and the December 2026 SI RMF draft note. Unsourced figures on the adoption-curve page, the "30% rule" answer and the homepage hero line are reworded.
+- Episodes 12 to 16 are built from `data/episodes.json` by `tools/build-episodes.py` (pages, schema, sitemap, llms files, podcast index and `/api/podcast-episodes.json`). Episodes 14, 15 and 16 are new.
+- Health: heading levels, document titles inside public and member files, llms dates, an unclosed style block on the Episode 13 page.
+
+## 2026-12-21 (Release A: video cutover and lesson restructure)
+
+- The course uses the 22 re-recorded videos in the `course-v2/` folder of the media container: 21 lessons (Introduction 3, Stage 1 seven, Stage 2 five, Stage 3 six) and a dated AI landscape update on the course home (reviewed December 2026, next review March 2027). `/api/course-video` has a key per video (`I-1` to `L-1`); every old key (`welcome`, `01` to `36`) still works.
+- Four lessons were merged into others: "The AI Capability Gap" into the introduction's "Why structure beats speed, and the capability gap", the Stage 1 recap into the Stage 1 check-in, "Identifying Safe Pilot Opportunities" into Stage 2 lesson 1, and the Stage 3 recap into "What you have built". New: "Find the AI already in use" and "When AI can act, and AI security" in Stage 1. The S3-5 video sits in "Beyond Day 90", which now comes between the scaling lesson and the closing lesson, the order the videos lead into each other.
+- Every lesson video has a poster, English captions (off by default; the CC choice is remembered) and a transcript, both served members-only through `/api/member-file`. The four "Note" banners about the old videos are gone. Each course page says the lessons are narrated with an AI voice, and each video shows its runtime.
+- Lessons have stable ids (the video id, or a slug for a text lesson). Course progress moves to new storage keys, so earlier ticks are cleared once with the notice "The course was updated. Your progress has been reset." Old `#lesson-N` links land on the lesson that now holds that content.
+
 ## 2026-12-17 (Release 5: Custom AI at Work is seats plus branding)
 
 - Custom AI at Work is now AI at Work seats ($9.99 each, $89.91 per 10-pack) plus branding at $299 once: your logo, company information and an intro in your words, in front of the 49-minute course.

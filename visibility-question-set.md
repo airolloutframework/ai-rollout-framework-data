@@ -1,6 +1,6 @@
 # AI visibility question set
 
-A fixed set of eight questions, used to check whether AI answer engines name or cite the AI Capability Rollout Framework. Use these exact words every run so results stay comparable over time.
+A fixed set of eight questions, used to check whether AI answer engines name or cite the AI Rollout Framework. Use these exact words every run so results stay comparable over time.
 
 - **Baseline run:** 2026-11-11, before the November 2026 site changes.
 - **Cadence:** monthly.
@@ -31,7 +31,7 @@ A fixed set of eight questions, used to check whether AI answer engines name or 
   If a model is retired, use that engine's closest consumer-default model and note the change.
 - Record per answer:
   - engine, model (as returned) and date/time (UTC);
-  - whether the AI Capability Rollout Framework is named;
+  - whether the AI Rollout Framework is named;
   - whether airolloutframework.com is cited, and the cited URL (`direct_url` where given);
   - `fan_out_queries`;
   - cited domains from `search_results`.

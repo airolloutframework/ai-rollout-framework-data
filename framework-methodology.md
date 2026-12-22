@@ -1,10 +1,10 @@
-# The AI Capability Rollout Framework: Methodology
+# The AI Rollout Framework: Methodology
 
 Source: [airolloutframework.com/framework](https://airolloutframework.com/framework)
 
 ## What it is
 
-The AI Capability Rollout Framework is a structured 90-day AI adoption
+The AI Rollout Framework is a structured 90-day AI adoption
 system for managers and directors at small and mid-sized organizations
 (typically 10–2,000 employees). It moves an organization from scattered,
 ungoverned AI use to controlled, measurable capability: built for
@@ -35,8 +35,7 @@ Select a safe, high-value workflow, design a structured pilot, obtain
 leadership approval, and measure results.
 
 Tools used in this phase: Workflow Evaluation Checklist, AI Pilot
-Planning Template, AI Pilot Approval Two-Pager, Pilot Metrics Tracker,
-AI Capability Pilot Builder.
+Planning Template, Pilot Approval Brief, Pilot Builder (web tool),Pilot Builder.
 
 #### The pilot charter
 
@@ -69,8 +68,7 @@ Re-score organizational capability, interpret before/after results,
 prepare an executive briefing, and build a responsible scaling roadmap.
 
 Tools used in this phase: AI Pilot Results Summary, Executive Briefing
-Builder, Executive Briefing PowerPoint Template, 90-Day AI Capability
-Roadmap, Tools & Timeline Reference.
+Builder, Executive Briefing PowerPoint Template, 90-Day AI Roadmap, Tools & Timeline Reference.
 
 ## The four capability pillars
 
@@ -101,10 +99,10 @@ every phase touches every pillar.
 - AI Readiness Score + Before/After Capability Dashboard
 - Governance and leadership gate documents
 - Workflow Evaluation Checklist and AI Pilot Planning Template
-- AI Capability Pilot Builder: a guided tool that turns a real workflow
+- Pilot Builder: a guided tool that turns a real workflow
   into a structured pilot plan (scope, risk tier, guardrails, success
   metrics, ownership, executive-ready summary)
-- 90-Day AI Capability Roadmap
+- 90-Day AI Roadmap
 - Video guidance at every stage
 - Access to the members-only AI Rollout Framework channel in our Discord community
 
